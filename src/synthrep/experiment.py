@@ -1,4 +1,4 @@
-"""Leakage-controlled repeated-cross-validation experiment runner."""
+"""Leakage-controlled repeated-cross-validation experiment runner"""
 
 from __future__ import annotations
 
@@ -251,11 +251,7 @@ def run_one_experiment(
         X_validation = preprocessor.transform(X_validation_raw)
 
         generator_seed = derive_seed(
-            config.random_state,
-            bundle.name,
-            model_name,
-            generator_name,
-            split_id,
+            config.random_state, bundle.name, "shared", generator_name, split_id
         )
         generator, canonical_generator_name = make_generator(
             generator_name,
@@ -323,6 +319,15 @@ def run_one_experiment(
                 model_name, random_state=model_seed, logreg_c=logreg_c
             )
             estimator.fit(X_regime, y_regime)
+
+            # Here we ensure deterministic accumulation of tree probabilities.
+            # Meaning we will predict using only 1 CPU in order  have tree
+            # probabilities always added in the same order.
+            # This will avoid small floating-point differences
+            # which affect average precision when predicted scores are tied.
+            if model_name == "random_forest":
+                estimator.set_params(n_jobs=1)
+
             probabilities = _positive_probabilities(
                 estimator, X_validation, config.positive_label
             )
@@ -411,9 +416,18 @@ def _load_completed_checkpoint(
         raise ValueError(f"Cannot read checkpoint {path}: {exc}") from exc
 
     required = {
-        "dataset", "model", "training_fraction", "split_id", "regime",
-        "metric", "score", "status", "regularization_policy",
-        "n_train_real", "n_train_regime", "logreg_c",
+        "dataset",
+        "model",
+        "training_fraction",
+        "split_id",
+        "regime",
+        "metric",
+        "score",
+        "status",
+        "regularization_policy",
+        "n_train_real",
+        "n_train_regime",
+        "logreg_c",
     }
     missing = required.difference(scores.columns)
     if missing:
@@ -426,7 +440,9 @@ def _load_completed_checkpoint(
         expected_regimes = {"Real-only", "Minority-replaced"}
         expected_regimes.update(f"Minority +{float(x):g}x" for x in config.mix_amounts)
 
-    _, canonical_generator = make_generator(generator_name, random_state=config.random_state)
+    _, canonical_generator = make_generator(
+        generator_name, random_state=config.random_state
+    )
     n_splits = config.n_splits * config.n_repeats
     expected_rows = n_splits * len(expected_regimes) * 2
     if (
@@ -441,12 +457,18 @@ def _load_completed_checkpoint(
         or set(scores["regularization_policy"]) != {config.regularization_policy}
         or scores.duplicated(["split_id", "regime", "metric"]).any()
     ):
-        raise ValueError(f"Checkpoint {path} does not match the requested experiment grid")
+        raise ValueError(
+            f"Checkpoint {path} does not match the requested experiment grid"
+        )
 
     if model == "logreg":
         expected_c = [
-            _logreg_c_for_regime(config.regularization_policy, int(n_real), int(n_regime))
-            for n_real, n_regime in zip(scores["n_train_real"], scores["n_train_regime"])
+            _logreg_c_for_regime(
+                config.regularization_policy, int(n_real), int(n_regime)
+            )
+            for n_real, n_regime in zip(
+                scores["n_train_real"], scores["n_train_regime"]
+            )
         ]
         if not np.allclose(scores["logreg_c"], expected_c, rtol=1e-10, atol=1e-12):
             raise ValueError(f"Checkpoint {path} contains mismatched logistic C values")
@@ -504,18 +526,29 @@ def run_experiment_grid(
     previous_manifest = None
     if resume and checkpoint_manifest_path.exists():
         try:
-            previous_manifest = json.loads(checkpoint_manifest_path.read_text(encoding="utf-8"))
+            previous_manifest = json.loads(
+                checkpoint_manifest_path.read_text(encoding="utf-8")
+            )
         except (ValueError, OSError) as exc:
             raise ValueError("Cannot read the saved checkpoint manifest") from exc
         fields = (
-            "requested_datasets", "source_fingerprint", "config", "data_dir",
-            "models", "generators", "max_rows_per_dataset", "environment",
+            "requested_datasets",
+            "source_fingerprint",
+            "config",
+            "data_dir",
+            "models",
+            "generators",
+            "max_rows_per_dataset",
+            "environment",
         )
-        different = [key for key in fields if previous_manifest.get(key) != manifest[key]]
+        different = [
+            key for key in fields if previous_manifest.get(key) != manifest[key]
+        ]
         if different:
             raise ValueError(
-                "Cannot resume: checkpoint manifest differs in " + ", ".join(different) +
-                ". Use a new --out-dir for changed code or settings."
+                "Cannot resume: checkpoint manifest differs in "
+                + ", ".join(different)
+                + ". Use a new --out-dir for changed code or settings."
             )
         manifest["created_utc"] = previous_manifest["created_utc"]
         # Retain metadata for datasets completed before the interrupted run.
@@ -576,11 +609,17 @@ def run_experiment_grid(
                     encountered_checkpoint_names.add(checkpoint_name)
                     if checkpoint_path.exists():
                         if not resume:
-                            raise FileExistsError(f"Checkpoint already exists: {checkpoint_path}")
+                            raise FileExistsError(
+                                f"Checkpoint already exists: {checkpoint_path}"
+                            )
                         if previous_manifest is None:
-                            raise ValueError("Checkpoint exists but no matching run manifest was loaded")
+                            raise ValueError(
+                                "Checkpoint exists but no matching run manifest was loaded"
+                            )
                         if bundle.name not in previous_manifest.get("datasets", {}):
-                            raise ValueError(f"Missing dataset metadata for {checkpoint_path}")
+                            raise ValueError(
+                                f"Missing dataset metadata for {checkpoint_path}"
+                            )
                         result = _load_completed_checkpoint(
                             checkpoint_path,
                             dataset=bundle.name,
@@ -612,10 +651,13 @@ def run_experiment_grid(
     unexpected = existing_checkpoint_names - encountered_checkpoint_names
     if unexpected:
         raise ValueError(
-            "Cannot resume: unrelated checkpoint files present: " + ", ".join(sorted(unexpected))
+            "Cannot resume: unrelated checkpoint files present: "
+            + ", ".join(sorted(unexpected))
         )
 
-    fold_scores = pd.concat(all_results, ignore_index=True) if all_results else pd.DataFrame()
+    fold_scores = (
+        pd.concat(all_results, ignore_index=True) if all_results else pd.DataFrame()
+    )
     if not fold_scores.empty:
         _assert_real_only_invariant(fold_scores)
     summary = summarize_scores(fold_scores)
