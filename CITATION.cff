@@ -1,8 +1,7 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the associated manuscript and this repository release."
-title: "Synthetic Replacement Experiments"
-version: 1.3.0
-date-released: 2026-09-14
+message: "If you use this code or the accompanying experimental results, please cite the associated paper and this repository."
+title: "When Does Synthetic Tabular Data Help Prediction? A Controlled Study of Generator and Classifier Dependence"
+type: software
 authors:
   - family-names: Ritter
     given-names: Debra
@@ -10,4 +9,5 @@ authors:
     given-names: Mario
   - family-names: Kuzmin
     given-names: Kiril
-repository-code: "https://github.com/DebraBeat/Synthetic-Data-Analysis"
+repository-code: "https://github.com/kuzminkg/synthetic-tabular-data-evaluation"
+license: MIT

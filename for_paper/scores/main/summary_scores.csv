@@ -1,0 +1,769 @@
+dataset,model,generator,synthetic_mode,categorical_encoding,training_fraction,regime,metric,mean,std,n,se_naive
+adult,logreg,bootstrap,class_conditional,target_order,0.1,Mixed +1x,AUPRC,0.7487238302344094,0.011200428593946156,50,0.001583979802195007
+adult,logreg,bootstrap,class_conditional,target_order,0.1,Mixed +1x,AUROC,0.8982448425924214,0.005335910340233882,50,0.0007546116770765592
+adult,logreg,bootstrap,class_conditional,target_order,0.1,Mixed +3x,AUPRC,0.7489991726995755,0.011386577812547887,50,0.001610305277152179
+adult,logreg,bootstrap,class_conditional,target_order,0.1,Mixed +3x,AUROC,0.898340042209192,0.005404541199531371,50,0.000764317546278142
+adult,logreg,bootstrap,class_conditional,target_order,0.1,Real-only,AUPRC,0.7496312413143588,0.01109553895887917,50,0.0015691461677485973
+adult,logreg,bootstrap,class_conditional,target_order,0.1,Real-only,AUROC,0.8987486056106249,0.005380542476329396,50,0.000760923614294955
+adult,logreg,bootstrap,class_conditional,target_order,0.1,Synthetic-only,AUPRC,0.7446626345162818,0.011629703363740692,50,0.0016446884223378089
+adult,logreg,bootstrap,class_conditional,target_order,0.1,Synthetic-only,AUROC,0.8965537868865013,0.005408250682818365,50,0.0007648421464355284
+adult,logreg,bootstrap,class_conditional,target_order,0.25,Mixed +1x,AUPRC,0.7545569107032664,0.010671555039313881,50,0.0015091857868208638
+adult,logreg,bootstrap,class_conditional,target_order,0.25,Mixed +1x,AUROC,0.9009564767386377,0.004973604910246685,50,0.0007033739517956282
+adult,logreg,bootstrap,class_conditional,target_order,0.25,Mixed +3x,AUPRC,0.7546620000004417,0.010601199710860706,50,0.0014992360408524943
+adult,logreg,bootstrap,class_conditional,target_order,0.25,Mixed +3x,AUROC,0.900982674302819,0.004961714053002939,50,0.0007016923306373933
+adult,logreg,bootstrap,class_conditional,target_order,0.25,Real-only,AUPRC,0.7547321933156738,0.010741091259224837,50,0.001519019693348287
+adult,logreg,bootstrap,class_conditional,target_order,0.25,Real-only,AUROC,0.9010972823847254,0.004991155870616934,50,0.0007058560324144561
+adult,logreg,bootstrap,class_conditional,target_order,0.25,Synthetic-only,AUPRC,0.7532180147904687,0.011013715257592123,50,0.0015575745489402265
+adult,logreg,bootstrap,class_conditional,target_order,0.25,Synthetic-only,AUROC,0.9003430141735635,0.005102774021959846,50,0.0007216412227580719
+adult,logreg,bootstrap,class_conditional,target_order,0.5,Mixed +1x,AUPRC,0.7560940062734569,0.010601637542355486,50,0.0014992979595762894
+adult,logreg,bootstrap,class_conditional,target_order,0.5,Mixed +1x,AUROC,0.9015816883238184,0.005316516057192484,50,0.0007518689112655944
+adult,logreg,bootstrap,class_conditional,target_order,0.5,Mixed +3x,AUPRC,0.7561706272496932,0.01061230785444779,50,0.0015008069695838587
+adult,logreg,bootstrap,class_conditional,target_order,0.5,Mixed +3x,AUROC,0.9016399252515199,0.005286957405280839,50,0.000747688686623703
+adult,logreg,bootstrap,class_conditional,target_order,0.5,Real-only,AUPRC,0.7561673554459247,0.010635570068717995,50,0.0015040967434750338
+adult,logreg,bootstrap,class_conditional,target_order,0.5,Real-only,AUROC,0.9016813604655853,0.005276795312803594,50,0.0007462515497233621
+adult,logreg,bootstrap,class_conditional,target_order,0.5,Synthetic-only,AUPRC,0.7551240925391517,0.010698065124420708,50,0.0015129348790106378
+adult,logreg,bootstrap,class_conditional,target_order,0.5,Synthetic-only,AUROC,0.9011588869993203,0.005360889492701391,50,0.0007581442626961727
+adult,logreg,bootstrap,class_conditional,target_order,1.0,Mixed +1x,AUPRC,0.7585445325156615,0.00994036999356185,50,0.0014057806059901722
+adult,logreg,bootstrap,class_conditional,target_order,1.0,Mixed +1x,AUROC,0.9029860906894744,0.004684500252721745,50,0.0006624883790339283
+adult,logreg,bootstrap,class_conditional,target_order,1.0,Mixed +3x,AUPRC,0.7587006677092307,0.009902709366018688,50,0.0014004545889662703
+adult,logreg,bootstrap,class_conditional,target_order,1.0,Mixed +3x,AUROC,0.903031082268273,0.004671240120138837,50,0.0006606131131001669
+adult,logreg,bootstrap,class_conditional,target_order,1.0,Real-only,AUPRC,0.7586619299786816,0.009965600627368487,50,0.0014093487564418338
+adult,logreg,bootstrap,class_conditional,target_order,1.0,Real-only,AUROC,0.9030404808532793,0.004671344925901574,50,0.0006606279348732747
+adult,logreg,bootstrap,class_conditional,target_order,1.0,Synthetic-only,AUPRC,0.7581710161730026,0.010295717286704684,50,0.0014560343021216887
+adult,logreg,bootstrap,class_conditional,target_order,1.0,Synthetic-only,AUROC,0.9028374061088239,0.004751404114443576,50,0.0006719500138961431
+adult,logreg,copula_quantile,class_conditional,target_order,0.1,Mixed +1x,AUPRC,0.7439194606023761,0.011490307912019023,50,0.001624974928502018
+adult,logreg,copula_quantile,class_conditional,target_order,0.1,Mixed +1x,AUROC,0.895190510339112,0.006099367039302153,50,0.0008625807588872535
+adult,logreg,copula_quantile,class_conditional,target_order,0.1,Mixed +3x,AUPRC,0.7397542189165748,0.011767062797163974,50,0.0016641139797045179
+adult,logreg,copula_quantile,class_conditional,target_order,0.1,Mixed +3x,AUROC,0.8923435317386748,0.006269572827278263,50,0.000886651492262275
+adult,logreg,copula_quantile,class_conditional,target_order,0.1,Real-only,AUPRC,0.7496312413143588,0.01109553895887917,50,0.0015691461677485973
+adult,logreg,copula_quantile,class_conditional,target_order,0.1,Real-only,AUROC,0.8987486056106249,0.005380542476329396,50,0.000760923614294955
+adult,logreg,copula_quantile,class_conditional,target_order,0.1,Synthetic-only,AUPRC,0.7193894015902914,0.01567165031623146,50,0.0022163060421983133
+adult,logreg,copula_quantile,class_conditional,target_order,0.1,Synthetic-only,AUROC,0.8837938642685472,0.0072311223090207625,50,0.0010226351240595812
+adult,logreg,copula_quantile,class_conditional,target_order,0.25,Mixed +1x,AUPRC,0.7483341420639371,0.01065205735277225,50,0.0015064283975466564
+adult,logreg,copula_quantile,class_conditional,target_order,0.25,Mixed +1x,AUROC,0.8971585320141693,0.005193704424950452,50,0.0007345007236722085
+adult,logreg,copula_quantile,class_conditional,target_order,0.25,Mixed +3x,AUPRC,0.743485567498428,0.010481976613330056,50,0.0014823753487048967
+adult,logreg,copula_quantile,class_conditional,target_order,0.25,Mixed +3x,AUROC,0.8942600708211057,0.005268042387168007,50,0.0007450136991089331
+adult,logreg,copula_quantile,class_conditional,target_order,0.25,Real-only,AUPRC,0.7547321933156738,0.010741091259224837,50,0.001519019693348287
+adult,logreg,copula_quantile,class_conditional,target_order,0.25,Real-only,AUROC,0.9010972823847254,0.004991155870616934,50,0.0007058560324144561
+adult,logreg,copula_quantile,class_conditional,target_order,0.25,Synthetic-only,AUPRC,0.7286334940636782,0.012995128217816745,50,0.0018377886570413748
+adult,logreg,copula_quantile,class_conditional,target_order,0.25,Synthetic-only,AUROC,0.8875804245977597,0.00592749593845056,50,0.0008382745147068218
+adult,logreg,copula_quantile,class_conditional,target_order,0.5,Mixed +1x,AUPRC,0.7494898322353091,0.0107226703014327,50,0.0015164145765141327
+adult,logreg,copula_quantile,class_conditional,target_order,0.5,Mixed +1x,AUROC,0.8976398116283809,0.005336070331142452,50,0.0007546343032078348
+adult,logreg,copula_quantile,class_conditional,target_order,0.5,Mixed +3x,AUPRC,0.7444987950397568,0.010512188005327121,50,0.0014866478847349388
+adult,logreg,copula_quantile,class_conditional,target_order,0.5,Mixed +3x,AUROC,0.8945532956570494,0.005320796932264371,50,0.0007524743184241431
+adult,logreg,copula_quantile,class_conditional,target_order,0.5,Real-only,AUPRC,0.7561673554459247,0.010635570068717995,50,0.0015040967434750338
+adult,logreg,copula_quantile,class_conditional,target_order,0.5,Real-only,AUROC,0.9016813604655853,0.005276795312803594,50,0.0007462515497233621
+adult,logreg,copula_quantile,class_conditional,target_order,0.5,Synthetic-only,AUPRC,0.7272999462870058,0.015093256423451308,50,0.0021345087934419673
+adult,logreg,copula_quantile,class_conditional,target_order,0.5,Synthetic-only,AUROC,0.8880877946758767,0.006062249211073232,50,0.000857331505278536
+adult,logreg,copula_quantile,class_conditional,target_order,1.0,Mixed +1x,AUPRC,0.7499236877095743,0.010191693071279156,50,0.0014413230564946885
+adult,logreg,copula_quantile,class_conditional,target_order,1.0,Mixed +1x,AUROC,0.8979854439250762,0.004959362584984124,50,0.0007013597828410239
+adult,logreg,copula_quantile,class_conditional,target_order,1.0,Mixed +3x,AUPRC,0.7443643293602124,0.010231721284682404,50,0.0014469839007219321
+adult,logreg,copula_quantile,class_conditional,target_order,1.0,Mixed +3x,AUROC,0.8946817355189842,0.004946147720505335,50,0.0006994909187839413
+adult,logreg,copula_quantile,class_conditional,target_order,1.0,Real-only,AUPRC,0.7586619299786816,0.009965600627368487,50,0.0014093487564418338
+adult,logreg,copula_quantile,class_conditional,target_order,1.0,Real-only,AUROC,0.9030404808532793,0.004671344925901574,50,0.0006606279348732747
+adult,logreg,copula_quantile,class_conditional,target_order,1.0,Synthetic-only,AUPRC,0.7248650175065966,0.014235779884493349,50,0.0020132432983608587
+adult,logreg,copula_quantile,class_conditional,target_order,1.0,Synthetic-only,AUROC,0.8870240228656244,0.005376138019135672,50,0.0007603007299851293
+adult,logreg,smote,class_conditional,target_order,0.1,Mixed +1x,AUPRC,0.74983856000372,0.01088784127097978,50,0.0015397732790385123
+adult,logreg,smote,class_conditional,target_order,0.1,Mixed +1x,AUROC,0.8984151236797157,0.0053472592281965615,50,0.0007562166522040266
+adult,logreg,smote,class_conditional,target_order,0.1,Mixed +3x,AUPRC,0.7487794600177157,0.011315582428293535,50,0.0016002650136243397
+adult,logreg,smote,class_conditional,target_order,0.1,Mixed +3x,AUROC,0.8980339816119678,0.00534799076564464,50,0.0007563201072220723
+adult,logreg,smote,class_conditional,target_order,0.1,Real-only,AUPRC,0.7496312413143588,0.01109553895887917,50,0.0015691461677485973
+adult,logreg,smote,class_conditional,target_order,0.1,Real-only,AUROC,0.8987486056106249,0.005380542476329396,50,0.000760923614294955
+adult,logreg,smote,class_conditional,target_order,0.1,Synthetic-only,AUPRC,0.7454742303864506,0.011533664046624639,50,0.0016311064118591516
+adult,logreg,smote,class_conditional,target_order,0.1,Synthetic-only,AUROC,0.8965550585524592,0.005465520150342617,50,0.0007729412722037966
+adult,logreg,smote,class_conditional,target_order,0.25,Mixed +1x,AUPRC,0.7550913161027304,0.010648141016646103,50,0.0015058745439802154
+adult,logreg,smote,class_conditional,target_order,0.25,Mixed +1x,AUROC,0.901032278895596,0.0049272807959616985,50,0.0006968227327269533
+adult,logreg,smote,class_conditional,target_order,0.25,Mixed +3x,AUPRC,0.7545898545373576,0.010442073912430995,50,0.00147673225462622
+adult,logreg,smote,class_conditional,target_order,0.25,Mixed +3x,AUROC,0.9007893861766242,0.004808233668661115,50,0.000679986926527949
+adult,logreg,smote,class_conditional,target_order,0.25,Real-only,AUPRC,0.7547321933156738,0.010741091259224837,50,0.001519019693348287
+adult,logreg,smote,class_conditional,target_order,0.25,Real-only,AUROC,0.9010972823847254,0.004991155870616934,50,0.0007058560324144561
+adult,logreg,smote,class_conditional,target_order,0.25,Synthetic-only,AUPRC,0.752908505231164,0.010589649586593612,50,0.0014976026066139325
+adult,logreg,smote,class_conditional,target_order,0.25,Synthetic-only,AUROC,0.9000395296800205,0.00484096655446828,50,0.0006846160556323594
+adult,logreg,smote,class_conditional,target_order,0.5,Mixed +1x,AUPRC,0.756291589447256,0.010594719447504643,50,0.001498319593219905
+adult,logreg,smote,class_conditional,target_order,0.5,Mixed +1x,AUROC,0.9016460773817084,0.005234311429252738,50,0.0007402434212933721
+adult,logreg,smote,class_conditional,target_order,0.5,Mixed +3x,AUPRC,0.7561533202190561,0.010707887722498756,50,0.0015143240041526093
+adult,logreg,smote,class_conditional,target_order,0.5,Mixed +3x,AUROC,0.9014924424682846,0.005264336068590886,50,0.0007444895465091091
+adult,logreg,smote,class_conditional,target_order,0.5,Real-only,AUPRC,0.7561673554459247,0.010635570068717995,50,0.0015040967434750338
+adult,logreg,smote,class_conditional,target_order,0.5,Real-only,AUROC,0.9016813604655853,0.005276795312803594,50,0.0007462515497233621
+adult,logreg,smote,class_conditional,target_order,0.5,Synthetic-only,AUPRC,0.7549140161157705,0.01062399814947804,50,0.0015024602269618507
+adult,logreg,smote,class_conditional,target_order,0.5,Synthetic-only,AUROC,0.9010030845255372,0.005278361962743577,50,0.0007464731074826236
+adult,logreg,smote,class_conditional,target_order,1.0,Mixed +1x,AUPRC,0.7587860485394786,0.009938696149899133,50,0.0014055438887492617
+adult,logreg,smote,class_conditional,target_order,1.0,Mixed +1x,AUROC,0.9030409108224401,0.004621669139163197,50,0.000653602717740578
+adult,logreg,smote,class_conditional,target_order,1.0,Mixed +3x,AUPRC,0.7587211190295897,0.010038859333204253,50,0.001419709101977318
+adult,logreg,smote,class_conditional,target_order,1.0,Mixed +3x,AUROC,0.9029872832906162,0.004607029299830767,50,0.0006515323318070895
+adult,logreg,smote,class_conditional,target_order,1.0,Real-only,AUPRC,0.7586619299786816,0.009965600627368487,50,0.0014093487564418338
+adult,logreg,smote,class_conditional,target_order,1.0,Real-only,AUROC,0.9030404808532793,0.004671344925901574,50,0.0006606279348732747
+adult,logreg,smote,class_conditional,target_order,1.0,Synthetic-only,AUPRC,0.7578300660526517,0.010130823612544944,50,0.0014327148150870652
+adult,logreg,smote,class_conditional,target_order,1.0,Synthetic-only,AUROC,0.9026170824040161,0.004630970971561375,50,0.0006549181954938205
+adult,random_forest,bootstrap,class_conditional,target_order,0.1,Mixed +1x,AUPRC,0.7500788681551284,0.013425018499041215,50,0.0018985843236453777
+adult,random_forest,bootstrap,class_conditional,target_order,0.1,Mixed +1x,AUROC,0.9012296408954037,0.005200943493119227,50,0.0007355244825105311
+adult,random_forest,bootstrap,class_conditional,target_order,0.1,Mixed +3x,AUPRC,0.7486149779756639,0.013612602634886626,50,0.0019251127265452394
+adult,random_forest,bootstrap,class_conditional,target_order,0.1,Mixed +3x,AUROC,0.8990910695533486,0.005110644039031626,50,0.0007227542112459739
+adult,random_forest,bootstrap,class_conditional,target_order,0.1,Real-only,AUPRC,0.7557604312758932,0.01336393353958618,50,0.0018899456058335455
+adult,random_forest,bootstrap,class_conditional,target_order,0.1,Real-only,AUROC,0.9040282244459777,0.0050541076201516995,50,0.000714758754211174
+adult,random_forest,bootstrap,class_conditional,target_order,0.1,Synthetic-only,AUPRC,0.737872818270561,0.015471364580475346,50,0.0021879813618126964
+adult,random_forest,bootstrap,class_conditional,target_order,0.1,Synthetic-only,AUROC,0.898458753810001,0.005079639998454026,50,0.0007183695777786531
+adult,random_forest,bootstrap,class_conditional,target_order,0.25,Mixed +1x,AUPRC,0.7738846992823295,0.011266530016545493,50,0.0015933279550282206
+adult,random_forest,bootstrap,class_conditional,target_order,0.25,Mixed +1x,AUROC,0.9079773952595026,0.0048994019986980004,50,0.0006928800754076561
+adult,random_forest,bootstrap,class_conditional,target_order,0.25,Mixed +3x,AUPRC,0.7704742504898063,0.012350310607054354,50,0.001746597676001656
+adult,random_forest,bootstrap,class_conditional,target_order,0.25,Mixed +3x,AUROC,0.9058362196144317,0.004914883092953162,50,0.0006950694327532587
+adult,random_forest,bootstrap,class_conditional,target_order,0.25,Real-only,AUPRC,0.7785394452018335,0.011469049849575709,50,0.0016219685844803071
+adult,random_forest,bootstrap,class_conditional,target_order,0.25,Real-only,AUROC,0.9106362147608431,0.004776106094944805,50,0.0006754434014803744
+adult,random_forest,bootstrap,class_conditional,target_order,0.25,Synthetic-only,AUPRC,0.7635527578960887,0.011741072898512462,50,0.0016604384529887509
+adult,random_forest,bootstrap,class_conditional,target_order,0.25,Synthetic-only,AUROC,0.905537731096033,0.004766362506121941,50,0.0006740654499344263
+adult,random_forest,bootstrap,class_conditional,target_order,0.5,Mixed +1x,AUPRC,0.7866662702472251,0.010677804272282522,50,0.001510069561822732
+adult,random_forest,bootstrap,class_conditional,target_order,0.5,Mixed +1x,AUROC,0.9121003953152441,0.004651334996208886,50,0.0006577981034779216
+adult,random_forest,bootstrap,class_conditional,target_order,0.5,Mixed +3x,AUPRC,0.7817207642252068,0.010013811937210123,50,0.0014161668652656152
+adult,random_forest,bootstrap,class_conditional,target_order,0.5,Mixed +3x,AUROC,0.9091838075507236,0.004470539352738792,50,0.0006322297383765837
+adult,random_forest,bootstrap,class_conditional,target_order,0.5,Real-only,AUPRC,0.7914443426288568,0.010330611916031044,50,0.0014609691479264208
+adult,random_forest,bootstrap,class_conditional,target_order,0.5,Real-only,AUROC,0.9144219284432729,0.0044843393713303314,50,0.0006341813557218994
+adult,random_forest,bootstrap,class_conditional,target_order,0.5,Synthetic-only,AUPRC,0.780614960091986,0.010743879679376768,50,0.0015194140355079325
+adult,random_forest,bootstrap,class_conditional,target_order,0.5,Synthetic-only,AUROC,0.9102346303380449,0.004587343398713055,50,0.0006487483249722691
+adult,random_forest,bootstrap,class_conditional,target_order,1.0,Mixed +1x,AUPRC,0.7947443563866743,0.010404168100617122,50,0.001471371563310226
+adult,random_forest,bootstrap,class_conditional,target_order,1.0,Mixed +1x,AUROC,0.914865939895975,0.004315909043123776,50,0.0006103617102754331
+adult,random_forest,bootstrap,class_conditional,target_order,1.0,Mixed +3x,AUPRC,0.7880233141914441,0.010772981191746751,50,0.0015235296108558523
+adult,random_forest,bootstrap,class_conditional,target_order,1.0,Mixed +3x,AUROC,0.9114309447033332,0.004350141042609934,50,0.0006152028460694804
+adult,random_forest,bootstrap,class_conditional,target_order,1.0,Real-only,AUPRC,0.8008005029420738,0.01011525693827563,50,0.0014305133548997945
+adult,random_forest,bootstrap,class_conditional,target_order,1.0,Real-only,AUROC,0.9175175402535981,0.004364985172381256,50,0.0006173021230339034
+adult,random_forest,bootstrap,class_conditional,target_order,1.0,Synthetic-only,AUPRC,0.7923088033638745,0.01016416684423746,50,0.0014374302601343556
+adult,random_forest,bootstrap,class_conditional,target_order,1.0,Synthetic-only,AUROC,0.9143173564920047,0.004364614203669345,50,0.0006172496601355433
+adult,random_forest,copula_quantile,class_conditional,target_order,0.1,Mixed +1x,AUPRC,0.7407077259960124,0.01604790225816149,50,0.00226951610211298
+adult,random_forest,copula_quantile,class_conditional,target_order,0.1,Mixed +1x,AUROC,0.9009388701181177,0.005250982193927049,50,0.0007426010234431262
+adult,random_forest,copula_quantile,class_conditional,target_order,0.1,Mixed +3x,AUPRC,0.7293223606476047,0.01588874970677875,50,0.0022470085324478046
+adult,random_forest,copula_quantile,class_conditional,target_order,0.1,Mixed +3x,AUROC,0.8976243246524866,0.00517789274128015,50,0.0007322646139231591
+adult,random_forest,copula_quantile,class_conditional,target_order,0.1,Real-only,AUPRC,0.7557604312758932,0.01336393353958618,50,0.0018899456058335455
+adult,random_forest,copula_quantile,class_conditional,target_order,0.1,Real-only,AUROC,0.9040282244459777,0.0050541076201516995,50,0.000714758754211174
+adult,random_forest,copula_quantile,class_conditional,target_order,0.1,Synthetic-only,AUPRC,0.668698853303302,0.01621358184721176,50,0.002292946734297309
+adult,random_forest,copula_quantile,class_conditional,target_order,0.1,Synthetic-only,AUROC,0.8708582549716128,0.007161522250697743,50,0.001012792189417344
+adult,random_forest,copula_quantile,class_conditional,target_order,0.25,Mixed +1x,AUPRC,0.7653389053517698,0.013075630238193022,50,0.0018491733619428314
+adult,random_forest,copula_quantile,class_conditional,target_order,0.25,Mixed +1x,AUROC,0.9078145617430673,0.005032916396169008,50,0.0007117618625752132
+adult,random_forest,copula_quantile,class_conditional,target_order,0.25,Mixed +3x,AUPRC,0.7539094017975478,0.013759285202190271,50,0.0019458567741496913
+adult,random_forest,copula_quantile,class_conditional,target_order,0.25,Mixed +3x,AUROC,0.9046927730264368,0.00518194669146208,50,0.0007328379290560061
+adult,random_forest,copula_quantile,class_conditional,target_order,0.25,Real-only,AUPRC,0.7785394452018335,0.011469049849575709,50,0.0016219685844803071
+adult,random_forest,copula_quantile,class_conditional,target_order,0.25,Real-only,AUROC,0.9106362147608431,0.004776106094944805,50,0.0006754434014803744
+adult,random_forest,copula_quantile,class_conditional,target_order,0.25,Synthetic-only,AUPRC,0.6784739903698837,0.01473926928207117,50,0.00208444745181742
+adult,random_forest,copula_quantile,class_conditional,target_order,0.25,Synthetic-only,AUROC,0.876326147244146,0.00681302505688348,50,0.0009635072436232345
+adult,random_forest,copula_quantile,class_conditional,target_order,0.5,Mixed +1x,AUPRC,0.7806380623239388,0.011154623641536215,50,0.0015775020037028077
+adult,random_forest,copula_quantile,class_conditional,target_order,0.5,Mixed +1x,AUROC,0.911917403909687,0.004688561096870883,50,0.0006630626691209677
+adult,random_forest,copula_quantile,class_conditional,target_order,0.5,Mixed +3x,AUPRC,0.7702280917111007,0.01268615068399114,50,0.0017940926351608987
+adult,random_forest,copula_quantile,class_conditional,target_order,0.5,Mixed +3x,AUROC,0.9093015458069648,0.004859922776955273,50,0.0006872968703256061
+adult,random_forest,copula_quantile,class_conditional,target_order,0.5,Real-only,AUPRC,0.7914443426288568,0.010330611916031044,50,0.0014609691479264208
+adult,random_forest,copula_quantile,class_conditional,target_order,0.5,Real-only,AUROC,0.9144219284432729,0.0044843393713303314,50,0.0006341813557218994
+adult,random_forest,copula_quantile,class_conditional,target_order,0.5,Synthetic-only,AUPRC,0.6868572282084068,0.012685933410601638,50,0.001794061908063481
+adult,random_forest,copula_quantile,class_conditional,target_order,0.5,Synthetic-only,AUROC,0.8793217591693445,0.004890302380036588,50,0.0006915931949953169
+adult,random_forest,copula_quantile,class_conditional,target_order,1.0,Mixed +1x,AUPRC,0.7913129565824052,0.010884392058798778,50,0.0015392854867739246
+adult,random_forest,copula_quantile,class_conditional,target_order,1.0,Mixed +1x,AUROC,0.9149435084989657,0.004298988621973329,50,0.0006079688013682304
+adult,random_forest,copula_quantile,class_conditional,target_order,1.0,Mixed +3x,AUPRC,0.7823374278500215,0.01114177959725501,50,0.0015756855815409875
+adult,random_forest,copula_quantile,class_conditional,target_order,1.0,Mixed +3x,AUROC,0.9125066822791241,0.004062966612799636,50,0.0005745902487290321
+adult,random_forest,copula_quantile,class_conditional,target_order,1.0,Real-only,AUPRC,0.8008005029420738,0.01011525693827563,50,0.0014305133548997945
+adult,random_forest,copula_quantile,class_conditional,target_order,1.0,Real-only,AUROC,0.9175175402535981,0.004364985172381256,50,0.0006173021230339034
+adult,random_forest,copula_quantile,class_conditional,target_order,1.0,Synthetic-only,AUPRC,0.6897721651359919,0.014158454743653126,50,0.0020023078720719932
+adult,random_forest,copula_quantile,class_conditional,target_order,1.0,Synthetic-only,AUROC,0.881014568959989,0.005779267666481581,50,0.0008173118714522561
+adult,random_forest,smote,class_conditional,target_order,0.1,Mixed +1x,AUPRC,0.7410748361543156,0.012521560243028544,50,0.0017708160317762714
+adult,random_forest,smote,class_conditional,target_order,0.1,Mixed +1x,AUROC,0.89957749246784,0.004674436716697934,50,0.000661065180120898
+adult,random_forest,smote,class_conditional,target_order,0.1,Mixed +3x,AUPRC,0.7335324145830401,0.012278527732278941,50,0.0017364460444963042
+adult,random_forest,smote,class_conditional,target_order,0.1,Mixed +3x,AUROC,0.8965399966101997,0.004754611825960631,50,0.000672403652809303
+adult,random_forest,smote,class_conditional,target_order,0.1,Real-only,AUPRC,0.7557604312758932,0.01336393353958618,50,0.0018899456058335455
+adult,random_forest,smote,class_conditional,target_order,0.1,Real-only,AUROC,0.9040282244459777,0.0050541076201516995,50,0.000714758754211174
+adult,random_forest,smote,class_conditional,target_order,0.1,Synthetic-only,AUPRC,0.7158806488692677,0.0169709390093546,50,0.0024000532113235894
+adult,random_forest,smote,class_conditional,target_order,0.1,Synthetic-only,AUROC,0.8928595835503572,0.0058919373160368224,50,0.0008332457660991407
+adult,random_forest,smote,class_conditional,target_order,0.25,Mixed +1x,AUPRC,0.7668077267111036,0.012064011327137159,50,0.001706108843546001
+adult,random_forest,smote,class_conditional,target_order,0.25,Mixed +1x,AUROC,0.9066265827906765,0.005007424837497409,50,0.0007081568117752727
+adult,random_forest,smote,class_conditional,target_order,0.25,Mixed +3x,AUPRC,0.7591600133732104,0.011995123092189771,50,0.0016963665759309472
+adult,random_forest,smote,class_conditional,target_order,0.25,Mixed +3x,AUROC,0.903431798888361,0.004979699819040125,50,0.0007042359020633393
+adult,random_forest,smote,class_conditional,target_order,0.25,Real-only,AUPRC,0.7785394452018335,0.011469049849575709,50,0.0016219685844803071
+adult,random_forest,smote,class_conditional,target_order,0.25,Real-only,AUROC,0.9106362147608431,0.004776106094944805,50,0.0006754434014803744
+adult,random_forest,smote,class_conditional,target_order,0.25,Synthetic-only,AUPRC,0.7407011369120278,0.012876143878126444,50,0.0018209617303513717
+adult,random_forest,smote,class_conditional,target_order,0.25,Synthetic-only,AUROC,0.9004657088870005,0.005388641562207162,50,0.0007620689980040711
+adult,random_forest,smote,class_conditional,target_order,0.5,Mixed +1x,AUPRC,0.781405219539408,0.0110208115900143,50,0.0015585781218956816
+adult,random_forest,smote,class_conditional,target_order,0.5,Mixed +1x,AUROC,0.9105283475602044,0.004589693998671016,50,0.0006490807500062953
+adult,random_forest,smote,class_conditional,target_order,0.5,Mixed +3x,AUPRC,0.7732104261383824,0.010589358401062267,50,0.001497561426761173
+adult,random_forest,smote,class_conditional,target_order,0.5,Mixed +3x,AUROC,0.9072896255038561,0.004480686014170061,50,0.0006336646929974747
+adult,random_forest,smote,class_conditional,target_order,0.5,Real-only,AUPRC,0.7914443426288568,0.010330611916031044,50,0.0014609691479264208
+adult,random_forest,smote,class_conditional,target_order,0.5,Real-only,AUROC,0.9144219284432729,0.0044843393713303314,50,0.0006341813557218994
+adult,random_forest,smote,class_conditional,target_order,0.5,Synthetic-only,AUPRC,0.7567700843321309,0.011234965458629077,50,0.00158886405243865
+adult,random_forest,smote,class_conditional,target_order,0.5,Synthetic-only,AUROC,0.9044608749037948,0.004755392605407457,50,0.0006725140716975953
+adult,random_forest,smote,class_conditional,target_order,1.0,Mixed +1x,AUPRC,0.7919400380304445,0.010092367205022046,50,0.0014272762577791623
+adult,random_forest,smote,class_conditional,target_order,1.0,Mixed +1x,AUROC,0.9139737679144478,0.0041297573175555526,50,0.0005840358807796595
+adult,random_forest,smote,class_conditional,target_order,1.0,Mixed +3x,AUPRC,0.7844080491837918,0.010131460298159797,50,0.0014328048560302146
+adult,random_forest,smote,class_conditional,target_order,1.0,Mixed +3x,AUROC,0.9107349117120398,0.004242322733270815,50,0.0005999550345355285
+adult,random_forest,smote,class_conditional,target_order,1.0,Real-only,AUPRC,0.8008005029420738,0.01011525693827563,50,0.0014305133548997945
+adult,random_forest,smote,class_conditional,target_order,1.0,Real-only,AUROC,0.9175175402535981,0.004364985172381256,50,0.0006173021230339034
+adult,random_forest,smote,class_conditional,target_order,1.0,Synthetic-only,AUPRC,0.7719902769060586,0.011625065318929446,50,0.001644032503750313
+adult,random_forest,smote,class_conditional,target_order,1.0,Synthetic-only,AUROC,0.9086449657781427,0.004372436198748619,50,0.0006183558572881358
+default_credit,logreg,bootstrap,class_conditional,target_order,0.1,Mixed +1x,AUPRC,0.5187488611732052,0.01609739286693379,50,0.0022765151311265686
+default_credit,logreg,bootstrap,class_conditional,target_order,0.1,Mixed +1x,AUROC,0.7517434548610035,0.01132942892466279,50,0.0016022232039200146
+default_credit,logreg,bootstrap,class_conditional,target_order,0.1,Mixed +3x,AUPRC,0.518341134033238,0.016839634078661903,50,0.002381483889944382
+default_credit,logreg,bootstrap,class_conditional,target_order,0.1,Mixed +3x,AUROC,0.7509488459157496,0.011284734212394591,50,0.0015959024170944097
+default_credit,logreg,bootstrap,class_conditional,target_order,0.1,Real-only,AUPRC,0.5206734885971219,0.015782029597458412,50,0.0022319160298499285
+default_credit,logreg,bootstrap,class_conditional,target_order,0.1,Real-only,AUROC,0.7527075062854149,0.011146931749323545,50,0.0015764142058740606
+default_credit,logreg,bootstrap,class_conditional,target_order,0.1,Synthetic-only,AUPRC,0.511989683885411,0.01815359014194662,50,0.0025673053384503426
+default_credit,logreg,bootstrap,class_conditional,target_order,0.1,Synthetic-only,AUROC,0.7472255333253183,0.011465826179352434,50,0.0016215126886652699
+default_credit,logreg,bootstrap,class_conditional,target_order,0.25,Mixed +1x,AUPRC,0.5310481396418689,0.014714712072069046,50,0.0020809745378735155
+default_credit,logreg,bootstrap,class_conditional,target_order,0.25,Mixed +1x,AUROC,0.7576771961647468,0.010327611179422765,50,0.001460544779685567
+default_credit,logreg,bootstrap,class_conditional,target_order,0.25,Mixed +3x,AUPRC,0.5309791896558036,0.015483193067489767,50,0.002189654162488511
+default_credit,logreg,bootstrap,class_conditional,target_order,0.25,Mixed +3x,AUROC,0.7575716440556021,0.010807470031285306,50,0.0015284070693184456
+default_credit,logreg,bootstrap,class_conditional,target_order,0.25,Real-only,AUPRC,0.5320071521561555,0.01493952918320446,50,0.0021127684786356395
+default_credit,logreg,bootstrap,class_conditional,target_order,0.25,Real-only,AUROC,0.7585763717817702,0.010923190669431605,50,0.0015447724389097421
+default_credit,logreg,bootstrap,class_conditional,target_order,0.25,Synthetic-only,AUPRC,0.5271693912741765,0.01665087923301297,50,0.0023547899236763463
+default_credit,logreg,bootstrap,class_conditional,target_order,0.25,Synthetic-only,AUROC,0.7549636451682697,0.011119170342999375,50,0.0015724881501406414
+default_credit,logreg,bootstrap,class_conditional,target_order,0.5,Mixed +1x,AUPRC,0.5382305902744352,0.015140943913341177,50,0.0021412528229377455
+default_credit,logreg,bootstrap,class_conditional,target_order,0.5,Mixed +1x,AUROC,0.7619160795492539,0.009553668768725453,50,0.0013510927943151802
+default_credit,logreg,bootstrap,class_conditional,target_order,0.5,Mixed +3x,AUPRC,0.538561953144743,0.014858476852490943,50,0.0021013059480999388
+default_credit,logreg,bootstrap,class_conditional,target_order,0.5,Mixed +3x,AUROC,0.7619411866100652,0.009734482820574084,50,0.0013766637627543768
+default_credit,logreg,bootstrap,class_conditional,target_order,0.5,Real-only,AUPRC,0.5389910544260927,0.015037510063326511,50,0.002126625067587825
+default_credit,logreg,bootstrap,class_conditional,target_order,0.5,Real-only,AUROC,0.7625564619763017,0.009656222361741957,50,0.0013655960625265833
+default_credit,logreg,bootstrap,class_conditional,target_order,0.5,Synthetic-only,AUPRC,0.5364009357377743,0.014832718494813022,50,0.0020976631662226815
+default_credit,logreg,bootstrap,class_conditional,target_order,0.5,Synthetic-only,AUROC,0.7601846218711106,0.009862892015497367,50,0.0013948235652537686
+default_credit,logreg,bootstrap,class_conditional,target_order,1.0,Mixed +1x,AUPRC,0.5437222306349383,0.013664420779263048,50,0.0019324409188006537
+default_credit,logreg,bootstrap,class_conditional,target_order,1.0,Mixed +1x,AUROC,0.7640646896032173,0.009810226887583253,50,0.0013873755914377433
+default_credit,logreg,bootstrap,class_conditional,target_order,1.0,Mixed +3x,AUPRC,0.5437936153772379,0.013541755046756993,50,0.0019150933645458044
+default_credit,logreg,bootstrap,class_conditional,target_order,1.0,Mixed +3x,AUROC,0.7644968320660026,0.009630733402181816,50,0.0013619913792965103
+default_credit,logreg,bootstrap,class_conditional,target_order,1.0,Real-only,AUPRC,0.5439357093143671,0.013647710983793832,50,0.0019300777968629492
+default_credit,logreg,bootstrap,class_conditional,target_order,1.0,Real-only,AUROC,0.7644903516433951,0.009715422762037828,50,0.0013739682634262172
+default_credit,logreg,bootstrap,class_conditional,target_order,1.0,Synthetic-only,AUPRC,0.5426092371314276,0.013207273972274195,50,0.0018677905973567346
+default_credit,logreg,bootstrap,class_conditional,target_order,1.0,Synthetic-only,AUROC,0.7631270129130238,0.00947877809768281,50,0.0013405016540468076
+default_credit,logreg,copula_quantile,class_conditional,target_order,0.1,Mixed +1x,AUPRC,0.5171566619953809,0.01607644085324924,50,0.0022735520689353968
+default_credit,logreg,copula_quantile,class_conditional,target_order,0.1,Mixed +1x,AUROC,0.7490989749175276,0.011297644676095297,50,0.0015977282323806161
+default_credit,logreg,copula_quantile,class_conditional,target_order,0.1,Mixed +3x,AUPRC,0.5127648578568631,0.01757830577462003,50,0.002485947843000894
+default_credit,logreg,copula_quantile,class_conditional,target_order,0.1,Mixed +3x,AUROC,0.7453943235618421,0.012468346215610245,50,0.0017632904318479262
+default_credit,logreg,copula_quantile,class_conditional,target_order,0.1,Real-only,AUPRC,0.5206734885971219,0.015782029597458412,50,0.0022319160298499285
+default_credit,logreg,copula_quantile,class_conditional,target_order,0.1,Real-only,AUROC,0.7527075062854149,0.011146931749323545,50,0.0015764142058740606
+default_credit,logreg,copula_quantile,class_conditional,target_order,0.1,Synthetic-only,AUPRC,0.5053394708050558,0.021692184316084627,50,0.003067738125730382
+default_credit,logreg,copula_quantile,class_conditional,target_order,0.1,Synthetic-only,AUROC,0.7388108663020222,0.014292349095971114,50,0.0020212433929693192
+default_credit,logreg,copula_quantile,class_conditional,target_order,0.25,Mixed +1x,AUPRC,0.5238291114662043,0.016646684358779213,50,0.0023541966788729633
+default_credit,logreg,copula_quantile,class_conditional,target_order,0.25,Mixed +1x,AUROC,0.7522510464234858,0.011898383275558594,50,0.0016826854998608174
+default_credit,logreg,copula_quantile,class_conditional,target_order,0.25,Mixed +3x,AUPRC,0.5190293905276028,0.018415377004457514,50,0.0026043275915917435
+default_credit,logreg,copula_quantile,class_conditional,target_order,0.25,Mixed +3x,AUROC,0.7475948219529467,0.013858750389957262,50,0.0019599232759020977
+default_credit,logreg,copula_quantile,class_conditional,target_order,0.25,Real-only,AUPRC,0.5320071521561555,0.01493952918320446,50,0.0021127684786356395
+default_credit,logreg,copula_quantile,class_conditional,target_order,0.25,Real-only,AUROC,0.7585763717817702,0.010923190669431605,50,0.0015447724389097421
+default_credit,logreg,copula_quantile,class_conditional,target_order,0.25,Synthetic-only,AUPRC,0.510576411346031,0.02082900220042074,50,0.0029456657402534047
+default_credit,logreg,copula_quantile,class_conditional,target_order,0.25,Synthetic-only,AUROC,0.7409440762323553,0.01600773696606011,50,0.0022638358720303347
+default_credit,logreg,copula_quantile,class_conditional,target_order,0.5,Mixed +1x,AUPRC,0.5302590197850463,0.014672960041982444,50,0.002075069909153007
+default_credit,logreg,copula_quantile,class_conditional,target_order,0.5,Mixed +1x,AUROC,0.7580123637630102,0.009116519744853398,50,0.0012892705864813783
+default_credit,logreg,copula_quantile,class_conditional,target_order,0.5,Mixed +3x,AUPRC,0.527016017661723,0.014454606160150691,50,0.0020441900070446795
+default_credit,logreg,copula_quantile,class_conditional,target_order,0.5,Mixed +3x,AUROC,0.7560018778819437,0.009539717419932215,50,0.0013491197756475008
+default_credit,logreg,copula_quantile,class_conditional,target_order,0.5,Real-only,AUPRC,0.5389910544260927,0.015037510063326511,50,0.002126625067587825
+default_credit,logreg,copula_quantile,class_conditional,target_order,0.5,Real-only,AUROC,0.7625564619763017,0.009656222361741957,50,0.0013655960625265833
+default_credit,logreg,copula_quantile,class_conditional,target_order,0.5,Synthetic-only,AUPRC,0.5217959955686918,0.015289007390976215,50,0.002162192160754105
+default_credit,logreg,copula_quantile,class_conditional,target_order,0.5,Synthetic-only,AUROC,0.7517385715744044,0.010412513231691132,50,0.0014725517430646904
+default_credit,logreg,copula_quantile,class_conditional,target_order,1.0,Mixed +1x,AUPRC,0.5362743513909296,0.01424267025723943,50,0.00201421774421959
+default_credit,logreg,copula_quantile,class_conditional,target_order,1.0,Mixed +1x,AUROC,0.7599837202297537,0.009838068506409644,50,0.0013913129909320135
+default_credit,logreg,copula_quantile,class_conditional,target_order,1.0,Mixed +3x,AUPRC,0.5337952120469871,0.014275989952537805,50,0.0020189298607181
+default_credit,logreg,copula_quantile,class_conditional,target_order,1.0,Mixed +3x,AUROC,0.7587271595749463,0.009988029062824621,50,0.0014125206162023214
+default_credit,logreg,copula_quantile,class_conditional,target_order,1.0,Real-only,AUPRC,0.5439357093143671,0.013647710983793832,50,0.0019300777968629492
+default_credit,logreg,copula_quantile,class_conditional,target_order,1.0,Real-only,AUROC,0.7644903516433951,0.009715422762037828,50,0.0013739682634262172
+default_credit,logreg,copula_quantile,class_conditional,target_order,1.0,Synthetic-only,AUPRC,0.5307239951661998,0.014000758694931956,50,0.001980006282988581
+default_credit,logreg,copula_quantile,class_conditional,target_order,1.0,Synthetic-only,AUROC,0.7564362063807281,0.009832646315471049,50,0.0013905461773356998
+default_credit,logreg,smote,class_conditional,target_order,0.1,Mixed +1x,AUPRC,0.5161672814273566,0.016431565794200007,50,0.0023237743197183484
+default_credit,logreg,smote,class_conditional,target_order,0.1,Mixed +1x,AUROC,0.7503185293855695,0.011016936615074776,50,0.0015580301176843486
+default_credit,logreg,smote,class_conditional,target_order,0.1,Mixed +3x,AUPRC,0.5150110166340399,0.017001382535544344,50,0.002404358576085989
+default_credit,logreg,smote,class_conditional,target_order,0.1,Mixed +3x,AUROC,0.7496941732265505,0.011001882713595522,50,0.0015559011745204896
+default_credit,logreg,smote,class_conditional,target_order,0.1,Real-only,AUPRC,0.5206734885971219,0.015782029597458412,50,0.0022319160298499285
+default_credit,logreg,smote,class_conditional,target_order,0.1,Real-only,AUROC,0.7527075062854149,0.011146931749323545,50,0.0015764142058740606
+default_credit,logreg,smote,class_conditional,target_order,0.1,Synthetic-only,AUPRC,0.5046957844151286,0.016775604084115808,50,0.002372428681275806
+default_credit,logreg,smote,class_conditional,target_order,0.1,Synthetic-only,AUROC,0.7449548820939362,0.0107285862288704,50,0.0015172512149957738
+default_credit,logreg,smote,class_conditional,target_order,0.25,Mixed +1x,AUPRC,0.5308189201394621,0.015052631471713217,50,0.002128763557670091
+default_credit,logreg,smote,class_conditional,target_order,0.25,Mixed +1x,AUROC,0.7576587066525687,0.010997835796536338,50,0.0015553288540214
+default_credit,logreg,smote,class_conditional,target_order,0.25,Mixed +3x,AUPRC,0.5300049063967118,0.014749799706047137,50,0.002085936678657855
+default_credit,logreg,smote,class_conditional,target_order,0.25,Mixed +3x,AUROC,0.7571228732863677,0.010845633309891337,50,0.001533804171937373
+default_credit,logreg,smote,class_conditional,target_order,0.25,Real-only,AUPRC,0.5320071521561555,0.01493952918320446,50,0.0021127684786356395
+default_credit,logreg,smote,class_conditional,target_order,0.25,Real-only,AUROC,0.7585763717817702,0.010923190669431605,50,0.0015447724389097421
+default_credit,logreg,smote,class_conditional,target_order,0.25,Synthetic-only,AUPRC,0.5254703394242346,0.016400830851131688,50,0.0023194277423857503
+default_credit,logreg,smote,class_conditional,target_order,0.25,Synthetic-only,AUROC,0.7532093379644492,0.011612545426531194,50,0.0016422619235874072
+default_credit,logreg,smote,class_conditional,target_order,0.5,Mixed +1x,AUPRC,0.538705343342174,0.015073864073957851,50,0.0021317663010759747
+default_credit,logreg,smote,class_conditional,target_order,0.5,Mixed +1x,AUROC,0.7620855094602923,0.009303113598121932,50,0.00131565894227616
+default_credit,logreg,smote,class_conditional,target_order,0.5,Mixed +3x,AUPRC,0.5383310460584851,0.014963144254262954,50,0.002116108154012372
+default_credit,logreg,smote,class_conditional,target_order,0.5,Mixed +3x,AUROC,0.7616306271999569,0.009537849262064406,50,0.00134885557822817
+default_credit,logreg,smote,class_conditional,target_order,0.5,Real-only,AUPRC,0.5389910544260927,0.015037510063326511,50,0.002126625067587825
+default_credit,logreg,smote,class_conditional,target_order,0.5,Real-only,AUROC,0.7625564619763017,0.009656222361741957,50,0.0013655960625265833
+default_credit,logreg,smote,class_conditional,target_order,0.5,Synthetic-only,AUPRC,0.5358778747570317,0.015159508961006605,50,0.0021438783171572008
+default_credit,logreg,smote,class_conditional,target_order,0.5,Synthetic-only,AUROC,0.7599966832542049,0.009746480802148759,50,0.0013783605335807778
+default_credit,logreg,smote,class_conditional,target_order,1.0,Mixed +1x,AUPRC,0.5436609224503924,0.01351405105996752,50,0.0019111754291608566
+default_credit,logreg,smote,class_conditional,target_order,1.0,Mixed +1x,AUROC,0.7641073984511911,0.009564007059778272,50,0.001352554849457046
+default_credit,logreg,smote,class_conditional,target_order,1.0,Mixed +3x,AUPRC,0.5437190636471362,0.01352144196857343,50,0.0019122206614797304
+default_credit,logreg,smote,class_conditional,target_order,1.0,Mixed +3x,AUROC,0.7640886903981275,0.009702328637338347,50,0.001372116474552476
+default_credit,logreg,smote,class_conditional,target_order,1.0,Real-only,AUPRC,0.5439357093143671,0.013647710983793832,50,0.0019300777968629492
+default_credit,logreg,smote,class_conditional,target_order,1.0,Real-only,AUROC,0.7644903516433951,0.009715422762037828,50,0.0013739682634262172
+default_credit,logreg,smote,class_conditional,target_order,1.0,Synthetic-only,AUPRC,0.5427251900127701,0.013379471260619547,50,0.0018921429714149215
+default_credit,logreg,smote,class_conditional,target_order,1.0,Synthetic-only,AUROC,0.7630776154796567,0.009017415027743668,50,0.0012752550629782054
+default_credit,random_forest,bootstrap,class_conditional,target_order,0.1,Mixed +1x,AUPRC,0.5146243759327652,0.016368125346107033,50,0.0023148024855087373
+default_credit,random_forest,bootstrap,class_conditional,target_order,0.1,Mixed +1x,AUROC,0.7582333878882171,0.00903498086359777,50,0.0012777392473081344
+default_credit,random_forest,bootstrap,class_conditional,target_order,0.1,Mixed +3x,AUPRC,0.5088236873747285,0.01598828322624726,50,0.0022610846977621137
+default_credit,random_forest,bootstrap,class_conditional,target_order,0.1,Mixed +3x,AUROC,0.7533553105330789,0.009066790827385584,50,0.0012822378555288668
+default_credit,random_forest,bootstrap,class_conditional,target_order,0.1,Real-only,AUPRC,0.5218738735783554,0.01684626745778097,50,0.002382421991415837
+default_credit,random_forest,bootstrap,class_conditional,target_order,0.1,Real-only,AUROC,0.7627555240660456,0.009014920976490341,50,0.0012749023508674346
+default_credit,random_forest,bootstrap,class_conditional,target_order,0.1,Synthetic-only,AUPRC,0.5089784567270916,0.01947940931606646,50,0.0027548044841798004
+default_credit,random_forest,bootstrap,class_conditional,target_order,0.1,Synthetic-only,AUROC,0.7551652276051202,0.011287869184924805,50,0.0015963457691613994
+default_credit,random_forest,bootstrap,class_conditional,target_order,0.25,Mixed +1x,AUPRC,0.5288469513745333,0.015972160389081568,50,0.002258804584263748
+default_credit,random_forest,bootstrap,class_conditional,target_order,0.25,Mixed +1x,AUROC,0.7650192932994259,0.007668053978376028,50,0.0010844265933228345
+default_credit,random_forest,bootstrap,class_conditional,target_order,0.25,Mixed +3x,AUPRC,0.5242705054655094,0.015630777375450138,50,0.0022105257354796118
+default_credit,random_forest,bootstrap,class_conditional,target_order,0.25,Mixed +3x,AUROC,0.7612216099812196,0.007665487909028812,50,0.0010840636963155522
+default_credit,random_forest,bootstrap,class_conditional,target_order,0.25,Real-only,AUPRC,0.5362837416533677,0.015232161947855805,50,0.002154153001092106
+default_credit,random_forest,bootstrap,class_conditional,target_order,0.25,Real-only,AUROC,0.7696969199156425,0.008071190010495943,50,0.0011414386377333605
+default_credit,random_forest,bootstrap,class_conditional,target_order,0.25,Synthetic-only,AUPRC,0.524565412547443,0.016486489109324026,50,0.0023315416494322366
+default_credit,random_forest,bootstrap,class_conditional,target_order,0.25,Synthetic-only,AUROC,0.7630030726479226,0.008206500913273998,50,0.001160574489117928
+default_credit,random_forest,bootstrap,class_conditional,target_order,0.5,Mixed +1x,AUPRC,0.5368346263830491,0.01637390617140673,50,0.002315620017662792
+default_credit,random_forest,bootstrap,class_conditional,target_order,0.5,Mixed +1x,AUROC,0.7699328158444887,0.008685848859247816,50,0.0012283645257471138
+default_credit,random_forest,bootstrap,class_conditional,target_order,0.5,Mixed +3x,AUPRC,0.5320211215604345,0.01569944886412806,50,0.0022202373505432783
+default_credit,random_forest,bootstrap,class_conditional,target_order,0.5,Mixed +3x,AUROC,0.7663895637108635,0.008154743597441658,50,0.0011532548993177154
+default_credit,random_forest,bootstrap,class_conditional,target_order,0.5,Real-only,AUPRC,0.5436048524140703,0.015972317231157093,50,0.0022588267650827843
+default_credit,random_forest,bootstrap,class_conditional,target_order,0.5,Real-only,AUROC,0.7737407022242375,0.008556150816809717,50,0.0012100224526841938
+default_credit,random_forest,bootstrap,class_conditional,target_order,0.5,Synthetic-only,AUPRC,0.5331001896959646,0.017135180242303583,50,0.002423280429237322
+default_credit,random_forest,bootstrap,class_conditional,target_order,0.5,Synthetic-only,AUROC,0.7678143060269857,0.008596370118603057,50,0.0012157103208907255
+default_credit,random_forest,bootstrap,class_conditional,target_order,1.0,Mixed +1x,AUPRC,0.5443131856840175,0.013546683062457847,50,0.001915790291209778
+default_credit,random_forest,bootstrap,class_conditional,target_order,1.0,Mixed +1x,AUROC,0.7734392405105749,0.007726145206670529,50,0.0010926419336137342
+default_credit,random_forest,bootstrap,class_conditional,target_order,1.0,Mixed +3x,AUPRC,0.539522753826162,0.013715172267724415,50,0.0019396182631299225
+default_credit,random_forest,bootstrap,class_conditional,target_order,1.0,Mixed +3x,AUROC,0.769935892566838,0.007665033099598634,50,0.001083999376549107
+default_credit,random_forest,bootstrap,class_conditional,target_order,1.0,Real-only,AUPRC,0.549285771570356,0.013948512674120842,50,0.0019726175798674703
+default_credit,random_forest,bootstrap,class_conditional,target_order,1.0,Real-only,AUROC,0.7769865014510511,0.007412740208191272,50,0.0010483197736772456
+default_credit,random_forest,bootstrap,class_conditional,target_order,1.0,Synthetic-only,AUPRC,0.5417318654505003,0.013528135464215654,50,0.0019131672647114224
+default_credit,random_forest,bootstrap,class_conditional,target_order,1.0,Synthetic-only,AUROC,0.7726371963725255,0.0077059936374411974,50,0.001089792071363012
+default_credit,random_forest,copula_quantile,class_conditional,target_order,0.1,Mixed +1x,AUPRC,0.5229693821043255,0.016565899575025262,50,0.0023427719851911418
+default_credit,random_forest,copula_quantile,class_conditional,target_order,0.1,Mixed +1x,AUROC,0.7603955207818508,0.009311226910395373,50,0.0013168063379014466
+default_credit,random_forest,copula_quantile,class_conditional,target_order,0.1,Mixed +3x,AUPRC,0.5189390300801164,0.01696644989180879,50,0.0023994183542319523
+default_credit,random_forest,copula_quantile,class_conditional,target_order,0.1,Mixed +3x,AUROC,0.7548256262614266,0.010209384158571788,50,0.001443824954052925
+default_credit,random_forest,copula_quantile,class_conditional,target_order,0.1,Real-only,AUPRC,0.5218738735783554,0.01684626745778097,50,0.002382421991415837
+default_credit,random_forest,copula_quantile,class_conditional,target_order,0.1,Real-only,AUROC,0.7627555240660456,0.009014920976490341,50,0.0012749023508674346
+default_credit,random_forest,copula_quantile,class_conditional,target_order,0.1,Synthetic-only,AUPRC,0.5002121978952307,0.024298712303694885,50,0.0034363568488087297
+default_credit,random_forest,copula_quantile,class_conditional,target_order,0.1,Synthetic-only,AUROC,0.7365017871530368,0.015591589992767618,50,0.0022049838026732592
+default_credit,random_forest,copula_quantile,class_conditional,target_order,0.25,Mixed +1x,AUPRC,0.5365961645798273,0.015041174958824833,50,0.002127143362079666
+default_credit,random_forest,copula_quantile,class_conditional,target_order,0.25,Mixed +1x,AUROC,0.7685477572360359,0.007646328739573101,50,0.0010813541805867453
+default_credit,random_forest,copula_quantile,class_conditional,target_order,0.25,Mixed +3x,AUPRC,0.5335726530794273,0.01526754850210086,50,0.0021591574155860067
+default_credit,random_forest,copula_quantile,class_conditional,target_order,0.25,Mixed +3x,AUROC,0.7650718343902644,0.008779232577079778,50,0.001241570977773392
+default_credit,random_forest,copula_quantile,class_conditional,target_order,0.25,Real-only,AUPRC,0.5362837416533677,0.015232161947855805,50,0.002154153001092106
+default_credit,random_forest,copula_quantile,class_conditional,target_order,0.25,Real-only,AUROC,0.7696969199156425,0.008071190010495943,50,0.0011414386377333605
+default_credit,random_forest,copula_quantile,class_conditional,target_order,0.25,Synthetic-only,AUPRC,0.5098349065089748,0.021476761399055598,50,0.0030372727246395395
+default_credit,random_forest,copula_quantile,class_conditional,target_order,0.25,Synthetic-only,AUROC,0.7428822368144508,0.014595942982911305,50,0.0020641780522057574
+default_credit,random_forest,copula_quantile,class_conditional,target_order,0.5,Mixed +1x,AUPRC,0.5433504947351114,0.015879023402975152,50,0.0022456330253727234
+default_credit,random_forest,copula_quantile,class_conditional,target_order,0.5,Mixed +1x,AUROC,0.7733792412719304,0.008203282269008039,50,0.0011601193040805904
+default_credit,random_forest,copula_quantile,class_conditional,target_order,0.5,Mixed +3x,AUPRC,0.5410976844978065,0.015432944578377093,50,0.002182547953009321
+default_credit,random_forest,copula_quantile,class_conditional,target_order,0.5,Mixed +3x,AUROC,0.7715561879044323,0.008853146397555986,50,0.0012520239705098182
+default_credit,random_forest,copula_quantile,class_conditional,target_order,0.5,Real-only,AUPRC,0.5436048524140703,0.015972317231157093,50,0.0022588267650827843
+default_credit,random_forest,copula_quantile,class_conditional,target_order,0.5,Real-only,AUROC,0.7737407022242375,0.008556150816809717,50,0.0012100224526841938
+default_credit,random_forest,copula_quantile,class_conditional,target_order,0.5,Synthetic-only,AUPRC,0.5165896681488942,0.018947451475385037,50,0.002679574284889563
+default_credit,random_forest,copula_quantile,class_conditional,target_order,0.5,Synthetic-only,AUROC,0.7517312233401598,0.012055180975689826,50,0.0017048600432682673
+default_credit,random_forest,copula_quantile,class_conditional,target_order,1.0,Mixed +1x,AUPRC,0.5494539073756249,0.014136806443355942,50,0.001999246340083733
+default_credit,random_forest,copula_quantile,class_conditional,target_order,1.0,Mixed +1x,AUROC,0.7771603510438719,0.007588227966105827,50,0.0010731374904045666
+default_credit,random_forest,copula_quantile,class_conditional,target_order,1.0,Mixed +3x,AUPRC,0.5481058678401339,0.014404661242427928,50,0.002037126729043165
+default_credit,random_forest,copula_quantile,class_conditional,target_order,1.0,Mixed +3x,AUROC,0.7758669753748066,0.008176052819625489,50,0.001156268478419315
+default_credit,random_forest,copula_quantile,class_conditional,target_order,1.0,Real-only,AUPRC,0.549285771570356,0.013948512674120842,50,0.0019726175798674703
+default_credit,random_forest,copula_quantile,class_conditional,target_order,1.0,Real-only,AUROC,0.7769865014510511,0.007412740208191272,50,0.0010483197736772456
+default_credit,random_forest,copula_quantile,class_conditional,target_order,1.0,Synthetic-only,AUPRC,0.5152560744555097,0.01735674061596961,50,0.002454613797769617
+default_credit,random_forest,copula_quantile,class_conditional,target_order,1.0,Synthetic-only,AUROC,0.7540391623210955,0.01030302716398435,50,0.0014570680748805073
+default_credit,random_forest,smote,class_conditional,target_order,0.1,Mixed +1x,AUPRC,0.5155519769165515,0.015998356379425187,50,0.0022625092567461224
+default_credit,random_forest,smote,class_conditional,target_order,0.1,Mixed +1x,AUROC,0.758243775249011,0.008940614362927908,50,0.0012643938088000336
+default_credit,random_forest,smote,class_conditional,target_order,0.1,Mixed +3x,AUPRC,0.5090684477501488,0.01586600313713413,50,0.002243791681718916
+default_credit,random_forest,smote,class_conditional,target_order,0.1,Mixed +3x,AUROC,0.7543226357358036,0.008455179554497266,50,0.0011957429598269736
+default_credit,random_forest,smote,class_conditional,target_order,0.1,Real-only,AUPRC,0.5218738735783554,0.01684626745778097,50,0.002382421991415837
+default_credit,random_forest,smote,class_conditional,target_order,0.1,Real-only,AUROC,0.7627555240660456,0.009014920976490341,50,0.0012749023508674346
+default_credit,random_forest,smote,class_conditional,target_order,0.1,Synthetic-only,AUPRC,0.506878145235823,0.019218226197889675,50,0.00271786761338095
+default_credit,random_forest,smote,class_conditional,target_order,0.1,Synthetic-only,AUROC,0.7518762222012291,0.009665855707709108,50,0.001366958423378361
+default_credit,random_forest,smote,class_conditional,target_order,0.25,Mixed +1x,AUPRC,0.5308104585915149,0.014594810168789238,50,0.00206401784809625
+default_credit,random_forest,smote,class_conditional,target_order,0.25,Mixed +1x,AUROC,0.7664110923444722,0.007638265793058829,50,0.001080213907755428
+default_credit,random_forest,smote,class_conditional,target_order,0.25,Mixed +3x,AUPRC,0.5246953690337106,0.015161914224224058,50,0.002144218472743521
+default_credit,random_forest,smote,class_conditional,target_order,0.25,Mixed +3x,AUROC,0.7631548476158436,0.007607617227095654,50,0.0010758795459901872
+default_credit,random_forest,smote,class_conditional,target_order,0.25,Real-only,AUPRC,0.5362837416533677,0.015232161947855805,50,0.002154153001092106
+default_credit,random_forest,smote,class_conditional,target_order,0.25,Real-only,AUROC,0.7696969199156425,0.008071190010495943,50,0.0011414386377333605
+default_credit,random_forest,smote,class_conditional,target_order,0.25,Synthetic-only,AUPRC,0.5237459758130807,0.014832397333114682,50,0.002097617747099731
+default_credit,random_forest,smote,class_conditional,target_order,0.25,Synthetic-only,AUROC,0.7614505097068771,0.008600544471705319,50,0.0012163006635678606
+default_credit,random_forest,smote,class_conditional,target_order,0.5,Mixed +1x,AUPRC,0.5386913491093803,0.01564898957155912,50,0.002213101328953404
+default_credit,random_forest,smote,class_conditional,target_order,0.5,Mixed +1x,AUROC,0.7709341999018419,0.008417102840680155,50,0.001190358099317898
+default_credit,random_forest,smote,class_conditional,target_order,0.5,Mixed +3x,AUPRC,0.5327273391001847,0.015590052948369059,50,0.0022047664317698177
+default_credit,random_forest,smote,class_conditional,target_order,0.5,Mixed +3x,AUROC,0.7672546955399672,0.00853285523542479,50,0.0012067279599704006
+default_credit,random_forest,smote,class_conditional,target_order,0.5,Real-only,AUPRC,0.5436048524140703,0.015972317231157093,50,0.0022588267650827843
+default_credit,random_forest,smote,class_conditional,target_order,0.5,Real-only,AUROC,0.7737407022242375,0.008556150816809717,50,0.0012100224526841938
+default_credit,random_forest,smote,class_conditional,target_order,0.5,Synthetic-only,AUPRC,0.5310858603870682,0.014665293430359116,50,0.002073985686539491
+default_credit,random_forest,smote,class_conditional,target_order,0.5,Synthetic-only,AUROC,0.7671030928281047,0.008245593854233164,50,0.0011661030658476782
+default_credit,random_forest,smote,class_conditional,target_order,1.0,Mixed +1x,AUPRC,0.5458716534262885,0.013208199571977722,50,0.0018679214969221404
+default_credit,random_forest,smote,class_conditional,target_order,1.0,Mixed +1x,AUROC,0.7743230865460156,0.0073552954853775806,50,0.001040195863068257
+default_credit,random_forest,smote,class_conditional,target_order,1.0,Mixed +3x,AUPRC,0.5404330229763893,0.013037600676994601,50,0.001843795169821041
+default_credit,random_forest,smote,class_conditional,target_order,1.0,Mixed +3x,AUROC,0.7710380437808564,0.007737640933066316,50,0.0010942676748315592
+default_credit,random_forest,smote,class_conditional,target_order,1.0,Real-only,AUPRC,0.549285771570356,0.013948512674120842,50,0.0019726175798674703
+default_credit,random_forest,smote,class_conditional,target_order,1.0,Real-only,AUROC,0.7769865014510511,0.007412740208191272,50,0.0010483197736772456
+default_credit,random_forest,smote,class_conditional,target_order,1.0,Synthetic-only,AUPRC,0.5390715594671412,0.012782738795782494,50,0.0018077522569268326
+default_credit,random_forest,smote,class_conditional,target_order,1.0,Synthetic-only,AUROC,0.7710851053629355,0.008265935850035227,50,0.0011689798584825794
+give_me_credit,logreg,bootstrap,class_conditional,target_order,0.1,Mixed +1x,AUPRC,0.296028680858629,0.03334986240111761,50,0.004716382771093708
+give_me_credit,logreg,bootstrap,class_conditional,target_order,0.1,Mixed +1x,AUROC,0.780201927291915,0.024827505669673178,50,0.0035111395237946716
+give_me_credit,logreg,bootstrap,class_conditional,target_order,0.1,Mixed +3x,AUPRC,0.2949109550645679,0.02865714546983706,50,0.004052732378234227
+give_me_credit,logreg,bootstrap,class_conditional,target_order,0.1,Mixed +3x,AUROC,0.7795521946301394,0.021185438257753493,50,0.002996073410893282
+give_me_credit,logreg,bootstrap,class_conditional,target_order,0.1,Real-only,AUPRC,0.2965813666270096,0.02768101394174603,50,0.003914686533665596
+give_me_credit,logreg,bootstrap,class_conditional,target_order,0.1,Real-only,AUROC,0.7809422582136948,0.01993701293578419,50,0.0028195194086993837
+give_me_credit,logreg,bootstrap,class_conditional,target_order,0.1,Synthetic-only,AUPRC,0.2903810296397741,0.03959740473355104,50,0.0055999186808964475
+give_me_credit,logreg,bootstrap,class_conditional,target_order,0.1,Synthetic-only,AUROC,0.7758322908076835,0.031180554302477435,50,0.004409596277687435
+give_me_credit,logreg,bootstrap,class_conditional,target_order,0.25,Mixed +1x,AUPRC,0.3040855707667038,0.017422484860275957,50,0.0024639114379642175
+give_me_credit,logreg,bootstrap,class_conditional,target_order,0.25,Mixed +1x,AUROC,0.7873113599798742,0.011682264613321426,50,0.0016521217055390442
+give_me_credit,logreg,bootstrap,class_conditional,target_order,0.25,Mixed +3x,AUPRC,0.303554852516311,0.019195811031348563,50,0.0027146976301284207
+give_me_credit,logreg,bootstrap,class_conditional,target_order,0.25,Mixed +3x,AUROC,0.7867107715195893,0.0135366500840053,50,0.001914371413789919
+give_me_credit,logreg,bootstrap,class_conditional,target_order,0.25,Real-only,AUPRC,0.3041965272744984,0.017572311665873242,50,0.0024851001480124895
+give_me_credit,logreg,bootstrap,class_conditional,target_order,0.25,Real-only,AUROC,0.7872965509518788,0.012165476410870455,50,0.001720458173298296
+give_me_credit,logreg,bootstrap,class_conditional,target_order,0.25,Synthetic-only,AUPRC,0.2978170655096651,0.02996238981916362,50,0.004237321804337074
+give_me_credit,logreg,bootstrap,class_conditional,target_order,0.25,Synthetic-only,AUROC,0.7814812431537811,0.02296585684955821,50,0.003247862622816426
+give_me_credit,logreg,bootstrap,class_conditional,target_order,0.5,Mixed +1x,AUPRC,0.30507643625538294,0.01457636993789768,50,0.0020614100056342366
+give_me_credit,logreg,bootstrap,class_conditional,target_order,0.5,Mixed +1x,AUROC,0.7879599688756989,0.00944333910430049,50,0.0013354898235389948
+give_me_credit,logreg,bootstrap,class_conditional,target_order,0.5,Mixed +3x,AUPRC,0.3051641745632605,0.013500570814256905,50,0.0019092690345300493
+give_me_credit,logreg,bootstrap,class_conditional,target_order,0.5,Mixed +3x,AUROC,0.7882028208605493,0.009164161118749858,50,0.0012960080941908244
+give_me_credit,logreg,bootstrap,class_conditional,target_order,0.5,Real-only,AUPRC,0.30503611255636687,0.012882084196758362,50,0.0018218018182687792
+give_me_credit,logreg,bootstrap,class_conditional,target_order,0.5,Real-only,AUROC,0.7881347444531964,0.008515401735680928,50,0.0012042596623655362
+give_me_credit,logreg,bootstrap,class_conditional,target_order,0.5,Synthetic-only,AUPRC,0.3022422742967612,0.0156968602973242,50,0.0022198712719151657
+give_me_credit,logreg,bootstrap,class_conditional,target_order,0.5,Synthetic-only,AUROC,0.7857485702881628,0.011684203801963703,50,0.0016523959482268348
+give_me_credit,logreg,bootstrap,class_conditional,target_order,1.0,Mixed +1x,AUPRC,0.30562816636036727,0.00874046951715552,50,0.0012360890532669955
+give_me_credit,logreg,bootstrap,class_conditional,target_order,1.0,Mixed +1x,AUROC,0.7885280099106999,0.005814129416696518,50,0.0008222420674484588
+give_me_credit,logreg,bootstrap,class_conditional,target_order,1.0,Mixed +3x,AUPRC,0.30616587554304786,0.009317970414752698,50,0.0013177600134334517
+give_me_credit,logreg,bootstrap,class_conditional,target_order,1.0,Mixed +3x,AUROC,0.7888860648035286,0.005697022724870144,50,0.0008056806802659083
+give_me_credit,logreg,bootstrap,class_conditional,target_order,1.0,Real-only,AUPRC,0.3068549120100532,0.008735593186280807,50,0.0012353994359412316
+give_me_credit,logreg,bootstrap,class_conditional,target_order,1.0,Real-only,AUROC,0.7894636796993154,0.00519724755255923,50,0.0007350017975839637
+give_me_credit,logreg,bootstrap,class_conditional,target_order,1.0,Synthetic-only,AUPRC,0.30656919502505364,0.010530284998757418,50,0.001489207186089669
+give_me_credit,logreg,bootstrap,class_conditional,target_order,1.0,Synthetic-only,AUROC,0.7891008379157554,0.00717224016280912,50,0.0010143079310841673
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,0.1,Mixed +1x,AUPRC,0.31548621413309463,0.018176336082893475,50,0.0025705221002679406
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,0.1,Mixed +1x,AUROC,0.7892439513378856,0.01335657491162737,50,0.001888904938687565
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,0.1,Mixed +3x,AUPRC,0.3291923279638975,0.01484432068854295,50,0.002099303964195296
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,0.1,Mixed +3x,AUROC,0.796267311613141,0.011475473244515179,50,0.001622876989704295
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,0.1,Real-only,AUPRC,0.2965813666270096,0.02768101394174603,50,0.003914686533665596
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,0.1,Real-only,AUROC,0.7809422582136948,0.01993701293578419,50,0.0028195194086993837
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,0.1,Synthetic-only,AUPRC,0.3441676214192219,0.010857912078386059,50,0.0015355406520308203
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,0.1,Synthetic-only,AUROC,0.8055769306147365,0.010752798052949816,50,0.001520675283994064
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,0.25,Mixed +1x,AUPRC,0.3207673401846216,0.012109913163100424,50,0.0017126003434417086
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,0.25,Mixed +1x,AUROC,0.7933685883233689,0.008880511916691458,50,0.0012558940393400948
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,0.25,Mixed +3x,AUPRC,0.3346902238453638,0.009905838612283762,50,0.0014008971312170775
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,0.25,Mixed +3x,AUROC,0.8005325043755994,0.007787374495587896,50,0.0011013010626938742
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,0.25,Real-only,AUPRC,0.3041965272744984,0.017572311665873242,50,0.0024851001480124895
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,0.25,Real-only,AUROC,0.7872965509518788,0.012165476410870455,50,0.001720458173298296
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,0.25,Synthetic-only,AUPRC,0.3453530710505839,0.009597361250449408,50,0.0013572718443379558
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,0.25,Synthetic-only,AUROC,0.8077725276425997,0.007560157951065799,50,0.0010691677908080041
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,0.5,Mixed +1x,AUPRC,0.32032115307318343,0.011366182766830307,50,0.0016074209821262768
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,0.5,Mixed +1x,AUROC,0.793983941904097,0.007337470778924573,50,0.001037675068907141
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,0.5,Mixed +3x,AUPRC,0.3351998434105585,0.009482575361696695,50,0.0013410386682736423
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,0.5,Mixed +3x,AUROC,0.801074941455974,0.007059079642928151,50,0.0009983046168900815
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,0.5,Real-only,AUPRC,0.30503611255636687,0.012882084196758362,50,0.0018218018182687792
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,0.5,Real-only,AUROC,0.7881347444531964,0.008515401735680928,50,0.0012042596623655362
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,0.5,Synthetic-only,AUPRC,0.34653202314388776,0.008657041437389355,50,0.00122429054107819
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,0.5,Synthetic-only,AUROC,0.8100412545615318,0.006208938222232814,50,0.000878076464181834
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,1.0,Mixed +1x,AUPRC,0.3207011314607746,0.008566032539134981,50,0.001211419939257393
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,1.0,Mixed +1x,AUROC,0.7946479272491667,0.005708476839613005,50,0.0008073005367073414
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,1.0,Mixed +3x,AUPRC,0.3348622080405936,0.008769445170228186,50,0.0012401868294223935
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,1.0,Mixed +3x,AUROC,0.8017541048573551,0.005665226423716088,50,0.0008011840042333718
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,1.0,Real-only,AUPRC,0.3068549120100532,0.008735593186280807,50,0.0012353994359412316
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,1.0,Real-only,AUROC,0.7894636796993154,0.00519724755255923,50,0.0007350017975839637
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,1.0,Synthetic-only,AUPRC,0.3468433778078279,0.008500990033953893,50,0.0012022215399616113
+give_me_credit,logreg,copula_quantile,class_conditional,target_order,1.0,Synthetic-only,AUROC,0.810583759766891,0.00536825206779844,50,0.0007591854880517966
+give_me_credit,logreg,smote,class_conditional,target_order,0.1,Mixed +1x,AUPRC,0.2939065159778956,0.03240804360628933,50,0.004583189479799303
+give_me_credit,logreg,smote,class_conditional,target_order,0.1,Mixed +1x,AUROC,0.7794691519658409,0.025321234885204533,50,0.003580963379069099
+give_me_credit,logreg,smote,class_conditional,target_order,0.1,Mixed +3x,AUPRC,0.28746679626802607,0.03541742124712998,50,0.005008779747197224
+give_me_credit,logreg,smote,class_conditional,target_order,0.1,Mixed +3x,AUROC,0.7751806551789607,0.029928157260495105,50,0.004232480589462699
+give_me_credit,logreg,smote,class_conditional,target_order,0.1,Real-only,AUPRC,0.2965813666270096,0.02768101394174603,50,0.003914686533665596
+give_me_credit,logreg,smote,class_conditional,target_order,0.1,Real-only,AUROC,0.7809422582136948,0.01993701293578419,50,0.0028195194086993837
+give_me_credit,logreg,smote,class_conditional,target_order,0.1,Synthetic-only,AUPRC,0.2835158870697867,0.040492074697500574,50,0.005726444120582975
+give_me_credit,logreg,smote,class_conditional,target_order,0.1,Synthetic-only,AUROC,0.7702099385073596,0.03507438155881538,50,0.004960266609232549
+give_me_credit,logreg,smote,class_conditional,target_order,0.25,Mixed +1x,AUPRC,0.3003078825860448,0.020763655899669966,50,0.0029364243777761393
+give_me_credit,logreg,smote,class_conditional,target_order,0.25,Mixed +1x,AUROC,0.7858605935313032,0.015290045975110118,50,0.0021623390387308884
+give_me_credit,logreg,smote,class_conditional,target_order,0.25,Mixed +3x,AUPRC,0.2974560638562438,0.02082450493498925,50,0.002945029730876724
+give_me_credit,logreg,smote,class_conditional,target_order,0.25,Mixed +3x,AUROC,0.784446405581143,0.016024566878852613,50,0.002266215981122806
+give_me_credit,logreg,smote,class_conditional,target_order,0.25,Real-only,AUPRC,0.3041965272744984,0.017572311665873242,50,0.0024851001480124895
+give_me_credit,logreg,smote,class_conditional,target_order,0.25,Real-only,AUROC,0.7872965509518788,0.012165476410870455,50,0.001720458173298296
+give_me_credit,logreg,smote,class_conditional,target_order,0.25,Synthetic-only,AUPRC,0.28961825902010024,0.028004403911152515,50,0.003960420781732603
+give_me_credit,logreg,smote,class_conditional,target_order,0.25,Synthetic-only,AUROC,0.7777034805215968,0.021601035466279946,50,0.003054847731771533
+give_me_credit,logreg,smote,class_conditional,target_order,0.5,Mixed +1x,AUPRC,0.30034539369626034,0.014788438193622553,50,0.002091400985973729
+give_me_credit,logreg,smote,class_conditional,target_order,0.5,Mixed +1x,AUROC,0.7864092698723222,0.010407654797384772,50,0.001471864656695895
+give_me_credit,logreg,smote,class_conditional,target_order,0.5,Mixed +3x,AUPRC,0.29551154606643715,0.01526575036311046,50,0.002158903120331281
+give_me_credit,logreg,smote,class_conditional,target_order,0.5,Mixed +3x,AUROC,0.7832996838917455,0.011347445386508436,50,0.0016047711163888238
+give_me_credit,logreg,smote,class_conditional,target_order,0.5,Real-only,AUPRC,0.30503611255636687,0.012882084196758362,50,0.0018218018182687792
+give_me_credit,logreg,smote,class_conditional,target_order,0.5,Real-only,AUROC,0.7881347444531964,0.008515401735680928,50,0.0012042596623655362
+give_me_credit,logreg,smote,class_conditional,target_order,0.5,Synthetic-only,AUPRC,0.291076116829178,0.022561126836837926,50,0.00319062515550758
+give_me_credit,logreg,smote,class_conditional,target_order,0.5,Synthetic-only,AUROC,0.7784749370295141,0.01911107956833361,50,0.0027027147917128742
+give_me_credit,logreg,smote,class_conditional,target_order,1.0,Mixed +1x,AUPRC,0.3019125238913782,0.010258233633043137,50,0.0014507333129841432
+give_me_credit,logreg,smote,class_conditional,target_order,1.0,Mixed +1x,AUROC,0.7871683120625161,0.006114551878936968,50,0.000864728219502655
+give_me_credit,logreg,smote,class_conditional,target_order,1.0,Mixed +3x,AUPRC,0.2975034889270241,0.00864657657215598,50,0.0012228105856440454
+give_me_credit,logreg,smote,class_conditional,target_order,1.0,Mixed +3x,AUROC,0.7844431944375332,0.005974593318518655,50,0.0008449350900712759
+give_me_credit,logreg,smote,class_conditional,target_order,1.0,Real-only,AUPRC,0.3068549120100532,0.008735593186280807,50,0.0012353994359412316
+give_me_credit,logreg,smote,class_conditional,target_order,1.0,Real-only,AUROC,0.7894636796993154,0.00519724755255923,50,0.0007350017975839637
+give_me_credit,logreg,smote,class_conditional,target_order,1.0,Synthetic-only,AUPRC,0.29342925216829846,0.014256194375700243,50,0.0020161303433942324
+give_me_credit,logreg,smote,class_conditional,target_order,1.0,Synthetic-only,AUROC,0.7816820885288304,0.01043524631117694,50,0.001475766685997024
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,0.1,Mixed +1x,AUPRC,0.32872844350453595,0.00974804224353636,50,0.0013785813547394971
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,0.1,Mixed +1x,AUROC,0.8360321267090738,0.005429560027679113,50,0.0007678557428862639
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,0.1,Mixed +3x,AUPRC,0.31764981192354036,0.010883043485419722,50,0.001539094769697673
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,0.1,Mixed +3x,AUROC,0.8306197793218375,0.005681655422498066,50,0.0008035074155227402
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,0.1,Real-only,AUPRC,0.34448623496290326,0.009991481956703975,50,0.001413008929137683
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,0.1,Real-only,AUROC,0.8411463846397409,0.005281953730053516,50,0.0007469810600868839
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,0.1,Synthetic-only,AUPRC,0.3279871154762835,0.012074291441914157,50,0.0017075626713200394
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,0.1,Synthetic-only,AUROC,0.8358689208164252,0.005458758639992136,50,0.0007719850502398189
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,0.25,Mixed +1x,AUPRC,0.34064599121689304,0.009867223126651023,50,0.0013954360768671332
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,0.25,Mixed +1x,AUROC,0.840091834360813,0.005596120167899209,50,0.0007914109038112663
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,0.25,Mixed +3x,AUPRC,0.3285563310143128,0.010081181676686285,50,0.0014256943851916881
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,0.25,Mixed +3x,AUROC,0.8348888882999492,0.0054423158527681596,50,0.0007696596889702827
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,0.25,Real-only,AUPRC,0.355439793685948,0.009731660502851142,50,0.001376264626754266
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,0.25,Real-only,AUROC,0.8448112740522009,0.00517375996204721,50,0.0007316801506790074
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,0.25,Synthetic-only,AUPRC,0.3397512462831799,0.009764198917129817,50,0.0013808662534313674
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,0.25,Synthetic-only,AUROC,0.8400942501869001,0.00580282339817036,50,0.0008206431549748454
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,0.5,Mixed +1x,AUPRC,0.34579662345548184,0.008850173028322084,50,0.0012516034726001656
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,0.5,Mixed +1x,AUROC,0.842755341320617,0.005701272144387885,50,0.0008062816389373284
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,0.5,Mixed +3x,AUPRC,0.3325793266987705,0.008957265779578,50,0.0012667486747259622
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,0.5,Mixed +3x,AUROC,0.8373507692847773,0.005794510731039658,50,0.0008194675663152722
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,0.5,Real-only,AUPRC,0.3606803740973049,0.008918045801420417,50,0.0012612021322233192
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,0.5,Real-only,AUROC,0.847205103733016,0.00554985599176682,50,0.0007848681612774221
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,0.5,Synthetic-only,AUPRC,0.3472891316404601,0.009596884537108566,50,0.0013572044268907576
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,0.5,Synthetic-only,AUROC,0.8425618202288112,0.005763066613258744,50,0.0008150206965330096
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,1.0,Mixed +1x,AUPRC,0.3477114603943454,0.006923705261971972,50,0.0009791597883354727
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,1.0,Mixed +1x,AUROC,0.8445851697290736,0.004848015873744611,50,0.0006856129799249679
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,1.0,Mixed +3x,AUPRC,0.3348529634823748,0.00804184198462727,50,0.0011372882001121252
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,1.0,Mixed +3x,AUROC,0.8391507012462909,0.004943127915502527,50,0.000699063853864872
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,1.0,Real-only,AUPRC,0.3634734874541461,0.008079249701962247,50,0.0011425784502313795
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,1.0,Real-only,AUROC,0.8488344463181899,0.004940637430426216,50,0.0006987116460876913
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,1.0,Synthetic-only,AUPRC,0.3512907831807705,0.008461681522860545,50,0.0011966624770111207
+give_me_credit,random_forest,bootstrap,class_conditional,target_order,1.0,Synthetic-only,AUROC,0.8453232801781502,0.004701306581661123,50,0.0006648651528659054
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,0.1,Mixed +1x,AUPRC,0.3426196721218219,0.01018518876774151,50,0.0014404032090670155
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,0.1,Mixed +1x,AUROC,0.8416914583710323,0.005157990363089813,50,0.0007294499926071338
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,0.1,Mixed +3x,AUPRC,0.3367587291647125,0.011497577127317311,50,0.001626002950788283
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,0.1,Mixed +3x,AUROC,0.8420828781821105,0.004417401041663827,50,0.0006247148463562022
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,0.1,Real-only,AUPRC,0.34448623496290326,0.009991481956703975,50,0.001413008929137683
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,0.1,Real-only,AUROC,0.8411463846397409,0.005281953730053516,50,0.0007469810600868839
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,0.1,Synthetic-only,AUPRC,0.33019237315473554,0.010529424372352962,50,0.0014890854751363372
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,0.1,Synthetic-only,AUROC,0.8377508699646918,0.005166699145844409,50,0.0007306816004754649
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,0.25,Mixed +1x,AUPRC,0.3546788133838758,0.008967733160685804,50,0.0012682289859584806
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,0.25,Mixed +1x,AUROC,0.845482705793753,0.0048358336111498455,50,0.0006838901478267771
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,0.25,Mixed +3x,AUPRC,0.34641700588623914,0.009846832339396445,50,0.0013925523840788443
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,0.25,Mixed +3x,AUROC,0.8454626871737233,0.004807232616425552,50,0.0006798453563631314
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,0.25,Real-only,AUPRC,0.355439793685948,0.009731660502851142,50,0.001376264626754266
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,0.25,Real-only,AUROC,0.8448112740522009,0.00517375996204721,50,0.0007316801506790074
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,0.25,Synthetic-only,AUPRC,0.32995076218070357,0.008622834473910183,50,0.0012194529459102052
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,0.25,Synthetic-only,AUROC,0.8401462298740543,0.004720919018581904,50,0.000667638770294361
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,0.5,Mixed +1x,AUPRC,0.3600223006311472,0.008848246141349063,50,0.001251330969631125
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,0.5,Mixed +1x,AUROC,0.8479030677733697,0.005070528635854437,50,0.0007170810365226493
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,0.5,Mixed +3x,AUPRC,0.349530873179005,0.009433169040839868,50,0.001334051559371374
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,0.5,Mixed +3x,AUROC,0.847047915254756,0.004829561470111529,50,0.0006830031331346268
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,0.5,Real-only,AUPRC,0.3606803740973049,0.008918045801420417,50,0.0012612021322233192
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,0.5,Real-only,AUROC,0.847205103733016,0.00554985599176682,50,0.0007848681612774221
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,0.5,Synthetic-only,AUPRC,0.3260730975956846,0.006950952735858965,50,0.0009830131630466118
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,0.5,Synthetic-only,AUROC,0.8408619630691357,0.0048282372005721145,50,0.000682815853140339
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,1.0,Mixed +1x,AUPRC,0.3615846772813817,0.008274474427751243,50,0.001170187395723516
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,1.0,Mixed +1x,AUROC,0.8489930279371944,0.0047980562888286825,50,0.0006785476276691042
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,1.0,Mixed +3x,AUPRC,0.35175530939884647,0.008852328376791606,50,0.0012519082849038895
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,1.0,Mixed +3x,AUROC,0.8481089174241044,0.005094577311343323,50,0.0007204820328259985
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,1.0,Real-only,AUPRC,0.3634734874541461,0.008079249701962247,50,0.0011425784502313795
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,1.0,Real-only,AUROC,0.8488344463181899,0.004940637430426216,50,0.0006987116460876913
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,1.0,Synthetic-only,AUPRC,0.32694498433670105,0.009222808456585166,50,0.0013043020802472015
+give_me_credit,random_forest,copula_quantile,class_conditional,target_order,1.0,Synthetic-only,AUROC,0.8422978466029062,0.0043228737117625825,50,0.0006113466631600766
+give_me_credit,random_forest,smote,class_conditional,target_order,0.1,Mixed +1x,AUPRC,0.33462564004804785,0.011027397116448841,50,0.0015595094559755912
+give_me_credit,random_forest,smote,class_conditional,target_order,0.1,Mixed +1x,AUROC,0.8390658702402088,0.005703747486461383,50,0.0008066317051705138
+give_me_credit,random_forest,smote,class_conditional,target_order,0.1,Mixed +3x,AUPRC,0.32646430836115864,0.009326190378271043,50,0.0013189224918224373
+give_me_credit,random_forest,smote,class_conditional,target_order,0.1,Mixed +3x,AUROC,0.8366058744409939,0.005324493856329533,50,0.0007529971424393446
+give_me_credit,random_forest,smote,class_conditional,target_order,0.1,Real-only,AUPRC,0.34448623496290326,0.009991481956703975,50,0.001413008929137683
+give_me_credit,random_forest,smote,class_conditional,target_order,0.1,Real-only,AUROC,0.8411463846397409,0.005281953730053516,50,0.0007469810600868839
+give_me_credit,random_forest,smote,class_conditional,target_order,0.1,Synthetic-only,AUPRC,0.3365319775155161,0.010771145624065904,50,0.0015232700223849617
+give_me_credit,random_forest,smote,class_conditional,target_order,0.1,Synthetic-only,AUROC,0.8412186635897367,0.005371266777498006,50,0.0007596118323861708
+give_me_credit,random_forest,smote,class_conditional,target_order,0.25,Mixed +1x,AUPRC,0.345382893845405,0.009782011170902176,50,0.0013833852865174977
+give_me_credit,random_forest,smote,class_conditional,target_order,0.25,Mixed +1x,AUROC,0.8435141543120735,0.005511566226365135,50,0.0007794531707243074
+give_me_credit,random_forest,smote,class_conditional,target_order,0.25,Mixed +3x,AUPRC,0.3369869202289037,0.009826831734289183,50,0.0013897238713790085
+give_me_credit,random_forest,smote,class_conditional,target_order,0.25,Mixed +3x,AUROC,0.8409814358726176,0.005868238894659081,50,0.0008298943032072172
+give_me_credit,random_forest,smote,class_conditional,target_order,0.25,Real-only,AUPRC,0.355439793685948,0.009731660502851142,50,0.001376264626754266
+give_me_credit,random_forest,smote,class_conditional,target_order,0.25,Real-only,AUROC,0.8448112740522009,0.00517375996204721,50,0.0007316801506790074
+give_me_credit,random_forest,smote,class_conditional,target_order,0.25,Synthetic-only,AUPRC,0.3435113750164625,0.011241858099650578,50,0.0015898388190799676
+give_me_credit,random_forest,smote,class_conditional,target_order,0.25,Synthetic-only,AUROC,0.8445035352613985,0.005683944282745731,50,0.0008038311092432027
+give_me_credit,random_forest,smote,class_conditional,target_order,0.5,Mixed +1x,AUPRC,0.35121950276765707,0.009157657937207839,50,0.0012950884054372946
+give_me_credit,random_forest,smote,class_conditional,target_order,0.5,Mixed +1x,AUROC,0.8458048056039307,0.00561398862908586,50,0.0007939378858261562
+give_me_credit,random_forest,smote,class_conditional,target_order,0.5,Mixed +3x,AUPRC,0.3425466484127832,0.008154408985672462,50,0.001153207578067503
+give_me_credit,random_forest,smote,class_conditional,target_order,0.5,Mixed +3x,AUROC,0.8439165181419956,0.0054311263397506665,50,0.0007680772528637138
+give_me_credit,random_forest,smote,class_conditional,target_order,0.5,Real-only,AUPRC,0.3606803740973049,0.008918045801420417,50,0.0012612021322233192
+give_me_credit,random_forest,smote,class_conditional,target_order,0.5,Real-only,AUROC,0.847205103733016,0.00554985599176682,50,0.0007848681612774221
+give_me_credit,random_forest,smote,class_conditional,target_order,0.5,Synthetic-only,AUPRC,0.3507036402801206,0.008885989482116429,50,0.0012566686840713727
+give_me_credit,random_forest,smote,class_conditional,target_order,0.5,Synthetic-only,AUROC,0.8465882707289115,0.005257430825211745,50,0.0007435129976252822
+give_me_credit,random_forest,smote,class_conditional,target_order,1.0,Mixed +1x,AUPRC,0.3544576676647275,0.008119962592086848,50,0.001148336122369141
+give_me_credit,random_forest,smote,class_conditional,target_order,1.0,Mixed +1x,AUROC,0.8477494132618318,0.004770201760668483,50,0.0006746084025193385
+give_me_credit,random_forest,smote,class_conditional,target_order,1.0,Mixed +3x,AUPRC,0.3471040646432859,0.008333285998635443,50,0.0011785046078404064
+give_me_credit,random_forest,smote,class_conditional,target_order,1.0,Mixed +3x,AUROC,0.8458778610807788,0.00502253803754369,50,0.0007102941410229036
+give_me_credit,random_forest,smote,class_conditional,target_order,1.0,Real-only,AUPRC,0.3634734874541461,0.008079249701962247,50,0.0011425784502313795
+give_me_credit,random_forest,smote,class_conditional,target_order,1.0,Real-only,AUROC,0.8488344463181899,0.004940637430426216,50,0.0006987116460876913
+give_me_credit,random_forest,smote,class_conditional,target_order,1.0,Synthetic-only,AUPRC,0.35525075525833605,0.009717768298941661,50,0.0013742999724362618
+give_me_credit,random_forest,smote,class_conditional,target_order,1.0,Synthetic-only,AUROC,0.8483845240342806,0.005592043563268822,50,0.0007908343848555936
+htru2,logreg,bootstrap,class_conditional,target_order,0.1,Mixed +1x,AUPRC,0.9186520941459208,0.015271925205032486,50,0.0021597763748504454
+htru2,logreg,bootstrap,class_conditional,target_order,0.1,Mixed +1x,AUROC,0.9741934506369739,0.005783361503426852,50,0.0008178908274252707
+htru2,logreg,bootstrap,class_conditional,target_order,0.1,Mixed +3x,AUPRC,0.9185669239453058,0.014477873115001032,50,0.002047480451355127
+htru2,logreg,bootstrap,class_conditional,target_order,0.1,Mixed +3x,AUROC,0.9742471339033816,0.006007633266857638,50,0.0008496076443753855
+htru2,logreg,bootstrap,class_conditional,target_order,0.1,Real-only,AUPRC,0.9190069735413116,0.013543670724217829,50,0.001915364282250429
+htru2,logreg,bootstrap,class_conditional,target_order,0.1,Real-only,AUROC,0.9742884645206036,0.005525558532354509,50,0.0007814319816142121
+htru2,logreg,bootstrap,class_conditional,target_order,0.1,Synthetic-only,AUPRC,0.9138544641749662,0.015571498599787367,50,0.0022021424506292954
+htru2,logreg,bootstrap,class_conditional,target_order,0.1,Synthetic-only,AUROC,0.9720285367933372,0.0063989253371119275,50,0.0009049446996356517
+htru2,logreg,bootstrap,class_conditional,target_order,0.25,Mixed +1x,AUPRC,0.9208584939350092,0.014774067019493383,50,0.002089368595037659
+htru2,logreg,bootstrap,class_conditional,target_order,0.25,Mixed +1x,AUROC,0.9758297916470451,0.005240009137725333,50,0.0007410491989530113
+htru2,logreg,bootstrap,class_conditional,target_order,0.25,Mixed +3x,AUPRC,0.9198064560346861,0.015256266874896498,50,0.0021575619525662022
+htru2,logreg,bootstrap,class_conditional,target_order,0.25,Mixed +3x,AUROC,0.9759452090946285,0.005546713004408996,50,0.0007844236757426419
+htru2,logreg,bootstrap,class_conditional,target_order,0.25,Real-only,AUPRC,0.9228599190338926,0.01346129195453077,50,0.0019037141649161243
+htru2,logreg,bootstrap,class_conditional,target_order,0.25,Real-only,AUROC,0.9759859452053249,0.0053768668469484256,50,0.0007604038018028724
+htru2,logreg,bootstrap,class_conditional,target_order,0.25,Synthetic-only,AUPRC,0.9220245009198392,0.013053123514402158,50,0.001845990430539869
+htru2,logreg,bootstrap,class_conditional,target_order,0.25,Synthetic-only,AUROC,0.9756867722771464,0.005386428091437568,50,0.0007617559659658434
+htru2,logreg,bootstrap,class_conditional,target_order,0.5,Mixed +1x,AUPRC,0.9209647910941798,0.014095973533974626,50,0.001993471694659912
+htru2,logreg,bootstrap,class_conditional,target_order,0.5,Mixed +1x,AUROC,0.9762862710446933,0.005609431063148256,50,0.0007932933486701193
+htru2,logreg,bootstrap,class_conditional,target_order,0.5,Mixed +3x,AUPRC,0.9199205345300093,0.015072790107300208,50,0.0021316144192546974
+htru2,logreg,bootstrap,class_conditional,target_order,0.5,Mixed +3x,AUROC,0.9766213945538231,0.00520889920861803,50,0.00073664959058621
+htru2,logreg,bootstrap,class_conditional,target_order,0.5,Real-only,AUPRC,0.9232838398119266,0.013042639786896971,50,0.001844507807577663
+htru2,logreg,bootstrap,class_conditional,target_order,0.5,Real-only,AUROC,0.9765212671253739,0.005448222055072457,50,0.0007704949521103683
+htru2,logreg,bootstrap,class_conditional,target_order,0.5,Synthetic-only,AUPRC,0.9214882814639148,0.013823503568406508,50,0.0019549386225953358
+htru2,logreg,bootstrap,class_conditional,target_order,0.5,Synthetic-only,AUROC,0.9761191632200237,0.005621741319621909,50,0.0007950342818362524
+htru2,logreg,bootstrap,class_conditional,target_order,1.0,Mixed +1x,AUPRC,0.9200819517918154,0.014799079768115706,50,0.0020929059318710507
+htru2,logreg,bootstrap,class_conditional,target_order,1.0,Mixed +1x,AUROC,0.9766019440650869,0.005379768819898855,50,0.000760814202753286
+htru2,logreg,bootstrap,class_conditional,target_order,1.0,Mixed +3x,AUPRC,0.919052752198193,0.015849718813174266,50,0.0022414887305391043
+htru2,logreg,bootstrap,class_conditional,target_order,1.0,Mixed +3x,AUROC,0.9768069559005051,0.00532130243767372,50,0.0007525458076847186
+htru2,logreg,bootstrap,class_conditional,target_order,1.0,Real-only,AUPRC,0.9223732138768217,0.013575906632615256,50,0.001919923128135535
+htru2,logreg,bootstrap,class_conditional,target_order,1.0,Real-only,AUROC,0.9767904346190842,0.005330605375751052,50,0.0007538614418046067
+htru2,logreg,bootstrap,class_conditional,target_order,1.0,Synthetic-only,AUPRC,0.9215955807011751,0.014540635990846961,50,0.002056356462378612
+htru2,logreg,bootstrap,class_conditional,target_order,1.0,Synthetic-only,AUROC,0.9765575973554619,0.005523798738908555,50,0.0007811831092383877
+htru2,logreg,copula_quantile,class_conditional,target_order,0.1,Mixed +1x,AUPRC,0.9180079205219813,0.01325109043833194,50,0.001873987181412147
+htru2,logreg,copula_quantile,class_conditional,target_order,0.1,Mixed +1x,AUROC,0.9735606156858271,0.005469405956274998,50,0.0007734908081488288
+htru2,logreg,copula_quantile,class_conditional,target_order,0.1,Mixed +3x,AUPRC,0.9171612291782475,0.013395792690603564,50,0.0018944511701789934
+htru2,logreg,copula_quantile,class_conditional,target_order,0.1,Mixed +3x,AUROC,0.9730252250531833,0.005793829602908509,50,0.0008193712402511937
+htru2,logreg,copula_quantile,class_conditional,target_order,0.1,Real-only,AUPRC,0.9190069735413116,0.013543670724217829,50,0.001915364282250429
+htru2,logreg,copula_quantile,class_conditional,target_order,0.1,Real-only,AUROC,0.9742884645206036,0.005525558532354509,50,0.0007814319816142121
+htru2,logreg,copula_quantile,class_conditional,target_order,0.1,Synthetic-only,AUPRC,0.9130872208740408,0.014055260186036984,50,0.0019877139577776093
+htru2,logreg,copula_quantile,class_conditional,target_order,0.1,Synthetic-only,AUROC,0.9713841690297447,0.0062432465816860015,50,0.0008829283989059808
+htru2,logreg,copula_quantile,class_conditional,target_order,0.25,Mixed +1x,AUPRC,0.9219541293385448,0.013122223107645674,50,0.0018557625887318135
+htru2,logreg,copula_quantile,class_conditional,target_order,0.25,Mixed +1x,AUROC,0.974840168711225,0.0057179415577669245,50,0.0008086390499850726
+htru2,logreg,copula_quantile,class_conditional,target_order,0.25,Mixed +3x,AUPRC,0.9210714380171012,0.012845151635828072,50,0.0018165787654127006
+htru2,logreg,copula_quantile,class_conditional,target_order,0.25,Mixed +3x,AUROC,0.9744126530856846,0.005585614201618529,50,0.0007899251358112692
+htru2,logreg,copula_quantile,class_conditional,target_order,0.25,Real-only,AUPRC,0.9228599190338926,0.01346129195453077,50,0.0019037141649161243
+htru2,logreg,copula_quantile,class_conditional,target_order,0.25,Real-only,AUROC,0.9759859452053249,0.0053768668469484256,50,0.0007604038018028724
+htru2,logreg,copula_quantile,class_conditional,target_order,0.25,Synthetic-only,AUPRC,0.9182782922121696,0.013552102207833032,50,0.0019165566740983837
+htru2,logreg,copula_quantile,class_conditional,target_order,0.25,Synthetic-only,AUROC,0.973409582658825,0.005638605186861858,50,0.000797419192812732
+htru2,logreg,copula_quantile,class_conditional,target_order,0.5,Mixed +1x,AUPRC,0.9232909566333062,0.012669900706762998,50,0.0017917945413424693
+htru2,logreg,copula_quantile,class_conditional,target_order,0.5,Mixed +1x,AUROC,0.9752462116323442,0.005715578724549106,50,0.0008083048949068463
+htru2,logreg,copula_quantile,class_conditional,target_order,0.5,Mixed +3x,AUPRC,0.922182730659239,0.012516435430288313,50,0.0017700912738080857
+htru2,logreg,copula_quantile,class_conditional,target_order,0.5,Mixed +3x,AUROC,0.9745662894357658,0.005631306221629519,50,0.0007963869632504456
+htru2,logreg,copula_quantile,class_conditional,target_order,0.5,Real-only,AUPRC,0.9232838398119266,0.013042639786896971,50,0.001844507807577663
+htru2,logreg,copula_quantile,class_conditional,target_order,0.5,Real-only,AUROC,0.9765212671253739,0.005448222055072457,50,0.0007704949521103683
+htru2,logreg,copula_quantile,class_conditional,target_order,0.5,Synthetic-only,AUPRC,0.9198809335724305,0.013226530940716226,50,0.0018705139439508258
+htru2,logreg,copula_quantile,class_conditional,target_order,0.5,Synthetic-only,AUROC,0.9735964854947986,0.005988759938755126,50,0.0008469385527184166
+htru2,logreg,copula_quantile,class_conditional,target_order,1.0,Mixed +1x,AUPRC,0.9240177718119432,0.012555562290016618,50,0.0017756246473761696
+htru2,logreg,copula_quantile,class_conditional,target_order,1.0,Mixed +1x,AUROC,0.9752723119522028,0.005641311135246377,50,0.0007978018717031787
+htru2,logreg,copula_quantile,class_conditional,target_order,1.0,Mixed +3x,AUPRC,0.9229423704800732,0.012787859568456704,50,0.0018084764435434024
+htru2,logreg,copula_quantile,class_conditional,target_order,1.0,Mixed +3x,AUROC,0.9747336305534727,0.005798024325251842,50,0.0008199644635740268
+htru2,logreg,copula_quantile,class_conditional,target_order,1.0,Real-only,AUPRC,0.9223732138768217,0.013575906632615256,50,0.001919923128135535
+htru2,logreg,copula_quantile,class_conditional,target_order,1.0,Real-only,AUROC,0.9767904346190842,0.005330605375751052,50,0.0007538614418046067
+htru2,logreg,copula_quantile,class_conditional,target_order,1.0,Synthetic-only,AUPRC,0.921652157163749,0.0126180764287508,50,0.0017844654816599648
+htru2,logreg,copula_quantile,class_conditional,target_order,1.0,Synthetic-only,AUROC,0.9743508136656871,0.005789063022208353,50,0.000818697143943963
+htru2,logreg,smote,class_conditional,target_order,0.1,Mixed +1x,AUPRC,0.9195475728297506,0.013173353665984057,50,0.0018629935416371983
+htru2,logreg,smote,class_conditional,target_order,0.1,Mixed +1x,AUROC,0.9741719725250207,0.005831821760400593,50,0.0008247441426901057
+htru2,logreg,smote,class_conditional,target_order,0.1,Mixed +3x,AUPRC,0.918166064982767,0.015684557295874695,50,0.002218131364764387
+htru2,logreg,smote,class_conditional,target_order,0.1,Mixed +3x,AUROC,0.97339287749594,0.007529025914881944,50,0.0010647650560284545
+htru2,logreg,smote,class_conditional,target_order,0.1,Real-only,AUPRC,0.9190069735413116,0.013543670724217829,50,0.001915364282250429
+htru2,logreg,smote,class_conditional,target_order,0.1,Real-only,AUROC,0.9742884645206036,0.005525558532354509,50,0.0007814319816142121
+htru2,logreg,smote,class_conditional,target_order,0.1,Synthetic-only,AUPRC,0.9133423418547832,0.017240731592072005,50,0.002438207644274251
+htru2,logreg,smote,class_conditional,target_order,0.1,Synthetic-only,AUROC,0.9701387266500635,0.008154671576135857,50,0.0011532447139669711
+htru2,logreg,smote,class_conditional,target_order,0.25,Mixed +1x,AUPRC,0.9213255310050686,0.014456325249615978,50,0.0020444331230083535
+htru2,logreg,smote,class_conditional,target_order,0.25,Mixed +1x,AUROC,0.975904171983957,0.0053645496714502,50,0.0007586618901389003
+htru2,logreg,smote,class_conditional,target_order,0.25,Mixed +3x,AUPRC,0.9187578128653591,0.01528973075403322,50,0.0021622944597386785
+htru2,logreg,smote,class_conditional,target_order,0.25,Mixed +3x,AUROC,0.9758418459658407,0.005511986024291245,50,0.0007795125391163635
+htru2,logreg,smote,class_conditional,target_order,0.25,Real-only,AUPRC,0.9228599190338926,0.01346129195453077,50,0.0019037141649161243
+htru2,logreg,smote,class_conditional,target_order,0.25,Real-only,AUROC,0.9759859452053249,0.0053768668469484256,50,0.0007604038018028724
+htru2,logreg,smote,class_conditional,target_order,0.25,Synthetic-only,AUPRC,0.9201092964545754,0.014226856212778619,50,0.0020119813006043447
+htru2,logreg,smote,class_conditional,target_order,0.25,Synthetic-only,AUROC,0.9746154265977445,0.006060416050302344,50,0.0008570722571961159
+htru2,logreg,smote,class_conditional,target_order,0.5,Mixed +1x,AUPRC,0.9202426704696777,0.014762604565056322,50,0.0020877475591853617
+htru2,logreg,smote,class_conditional,target_order,0.5,Mixed +1x,AUROC,0.9764566427645357,0.005542406910342104,50,0.0007838147020796166
+htru2,logreg,smote,class_conditional,target_order,0.5,Mixed +3x,AUPRC,0.9172048022676021,0.015828222947791154,50,0.00223844875610313
+htru2,logreg,smote,class_conditional,target_order,0.5,Mixed +3x,AUROC,0.9764069404434959,0.005381481157508603,50,0.0007610563638603929
+htru2,logreg,smote,class_conditional,target_order,0.5,Real-only,AUPRC,0.9232838398119266,0.013042639786896971,50,0.001844507807577663
+htru2,logreg,smote,class_conditional,target_order,0.5,Real-only,AUROC,0.9765212671253739,0.005448222055072457,50,0.0007704949521103683
+htru2,logreg,smote,class_conditional,target_order,0.5,Synthetic-only,AUPRC,0.9206408952628499,0.014879999324458631,50,0.0021043496852751887
+htru2,logreg,smote,class_conditional,target_order,0.5,Synthetic-only,AUROC,0.9759308727882694,0.005814653132072501,50,0.0008223161319872126
+htru2,logreg,smote,class_conditional,target_order,1.0,Mixed +1x,AUPRC,0.9183646765289559,0.01602049800397114,50,0.0022656405553187083
+htru2,logreg,smote,class_conditional,target_order,1.0,Mixed +1x,AUROC,0.9766019192608962,0.005466974788621405,50,0.0007731469891220174
+htru2,logreg,smote,class_conditional,target_order,1.0,Mixed +3x,AUPRC,0.9169161352044013,0.016083371549868598,50,0.0022745322174509757
+htru2,logreg,smote,class_conditional,target_order,1.0,Mixed +3x,AUROC,0.9766978059969738,0.005311922722227859,50,0.000751219315605245
+htru2,logreg,smote,class_conditional,target_order,1.0,Real-only,AUPRC,0.9223732138768217,0.013575906632615256,50,0.001919923128135535
+htru2,logreg,smote,class_conditional,target_order,1.0,Real-only,AUROC,0.9767904346190842,0.005330605375751052,50,0.0007538614418046067
+htru2,logreg,smote,class_conditional,target_order,1.0,Synthetic-only,AUPRC,0.9196700916349891,0.01462394632649731,50,0.00206813832303487
+htru2,logreg,smote,class_conditional,target_order,1.0,Synthetic-only,AUROC,0.9766844012216085,0.005110959412210994,50,0.000722798811748721
+htru2,random_forest,bootstrap,class_conditional,target_order,0.1,Mixed +1x,AUPRC,0.9099007057399795,0.015313310787311879,50,0.002165629180025068
+htru2,random_forest,bootstrap,class_conditional,target_order,0.1,Mixed +1x,AUROC,0.9671225449460773,0.007474376036658424,50,0.0010570363961318805
+htru2,random_forest,bootstrap,class_conditional,target_order,0.1,Mixed +3x,AUPRC,0.9068376369075662,0.01624965435221557,50,0.002298048156877825
+htru2,random_forest,bootstrap,class_conditional,target_order,0.1,Mixed +3x,AUROC,0.9652260402029436,0.008037867457579605,50,0.0011367261171066425
+htru2,random_forest,bootstrap,class_conditional,target_order,0.1,Real-only,AUPRC,0.9117875662474831,0.01475793714354182,50,0.0020870874861046496
+htru2,random_forest,bootstrap,class_conditional,target_order,0.1,Real-only,AUROC,0.9671432672489128,0.007628516289819682,50,0.0010788351197847078
+htru2,random_forest,bootstrap,class_conditional,target_order,0.1,Synthetic-only,AUPRC,0.9054299642648932,0.0168390202161364,50,0.002381397076673482
+htru2,random_forest,bootstrap,class_conditional,target_order,0.1,Synthetic-only,AUROC,0.9655640992272034,0.00876145159592861,50,0.0012390563673037639
+htru2,random_forest,bootstrap,class_conditional,target_order,0.25,Mixed +1x,AUPRC,0.9177097986134108,0.013402167177261923,50,0.001895352658727535
+htru2,random_forest,bootstrap,class_conditional,target_order,0.25,Mixed +1x,AUROC,0.9700769316495108,0.006957760644525254,50,0.000983975946723338
+htru2,random_forest,bootstrap,class_conditional,target_order,0.25,Mixed +3x,AUPRC,0.915327484388995,0.013358716112392224,50,0.0018892077502037068
+htru2,random_forest,bootstrap,class_conditional,target_order,0.25,Mixed +3x,AUROC,0.9687482667303832,0.006762609372682542,50,0.0009563773891879059
+htru2,random_forest,bootstrap,class_conditional,target_order,0.25,Real-only,AUPRC,0.9190305346615637,0.013397541493738657,50,0.0018946984882901503
+htru2,random_forest,bootstrap,class_conditional,target_order,0.25,Real-only,AUROC,0.9710002270211575,0.006585792027491353,50,0.0009313716404246874
+htru2,random_forest,bootstrap,class_conditional,target_order,0.25,Synthetic-only,AUPRC,0.9140487005480309,0.014144356978935351,50,0.0020003141470656912
+htru2,random_forest,bootstrap,class_conditional,target_order,0.25,Synthetic-only,AUROC,0.969150880430039,0.007706680270055755,50,0.0010898891758785996
+htru2,random_forest,bootstrap,class_conditional,target_order,0.5,Mixed +1x,AUPRC,0.9211843079844984,0.012771676980758493,50,0.0018061878800436921
+htru2,random_forest,bootstrap,class_conditional,target_order,0.5,Mixed +1x,AUROC,0.9716107816279812,0.006649516184864908,50,0.0009403835971855353
+htru2,random_forest,bootstrap,class_conditional,target_order,0.5,Mixed +3x,AUPRC,0.9202269018872268,0.013079659207103224,50,0.00184974314419035
+htru2,random_forest,bootstrap,class_conditional,target_order,0.5,Mixed +3x,AUROC,0.9707443507999729,0.006952089729593585,50,0.000983173958242595
+htru2,random_forest,bootstrap,class_conditional,target_order,0.5,Real-only,AUPRC,0.9229793378922405,0.013128329732433374,50,0.0018566261958913222
+htru2,random_forest,bootstrap,class_conditional,target_order,0.5,Real-only,AUROC,0.9727742646171752,0.0065704297208985666,50,0.0009291990821914022
+htru2,random_forest,bootstrap,class_conditional,target_order,0.5,Synthetic-only,AUPRC,0.9184345271166938,0.012868530304664633,50,0.00181988500846659
+htru2,random_forest,bootstrap,class_conditional,target_order,0.5,Synthetic-only,AUROC,0.9708341016978244,0.006897914526929661,50,0.0009755124276074319
+htru2,random_forest,bootstrap,class_conditional,target_order,1.0,Mixed +1x,AUPRC,0.9255241374853891,0.012074834412735502,50,0.0017076394589899911
+htru2,random_forest,bootstrap,class_conditional,target_order,1.0,Mixed +1x,AUROC,0.9730664741386612,0.006851732863870576,50,0.0009689813541843216
+htru2,random_forest,bootstrap,class_conditional,target_order,1.0,Mixed +3x,AUPRC,0.923812275114665,0.013175113086725613,50,0.0018632423613046613
+htru2,random_forest,bootstrap,class_conditional,target_order,1.0,Mixed +3x,AUROC,0.9727481362788335,0.006612850254740596,50,0.0009351982516196527
+htru2,random_forest,bootstrap,class_conditional,target_order,1.0,Real-only,AUPRC,0.9272972163304511,0.01239956442530519,50,0.0017535632177785553
+htru2,random_forest,bootstrap,class_conditional,target_order,1.0,Real-only,AUROC,0.97456660863015,0.0066907516153292155,50,0.0009462151676868269
+htru2,random_forest,bootstrap,class_conditional,target_order,1.0,Synthetic-only,AUPRC,0.9232338353697387,0.013175945201920523,50,0.0018633600401640712
+htru2,random_forest,bootstrap,class_conditional,target_order,1.0,Synthetic-only,AUROC,0.972424022871984,0.00673150539269975,50,0.0009519786221543614
+htru2,random_forest,copula_quantile,class_conditional,target_order,0.1,Mixed +1x,AUPRC,0.9100251929715997,0.015360986214395779,50,0.002172371503582466
+htru2,random_forest,copula_quantile,class_conditional,target_order,0.1,Mixed +1x,AUROC,0.9666298449113697,0.008129564800860854,50,0.001149694079756835
+htru2,random_forest,copula_quantile,class_conditional,target_order,0.1,Mixed +3x,AUPRC,0.9085732797086753,0.014030729371614922,50,0.0019842447767324353
+htru2,random_forest,copula_quantile,class_conditional,target_order,0.1,Mixed +3x,AUROC,0.9663649681048241,0.007488088397077999,50,0.0010589756167396316
+htru2,random_forest,copula_quantile,class_conditional,target_order,0.1,Real-only,AUPRC,0.9117875662474831,0.01475793714354182,50,0.0020870874861046496
+htru2,random_forest,copula_quantile,class_conditional,target_order,0.1,Real-only,AUROC,0.9671432672489128,0.007628516289819682,50,0.0010788351197847078
+htru2,random_forest,copula_quantile,class_conditional,target_order,0.1,Synthetic-only,AUPRC,0.9013657172141346,0.01618867325735169,50,0.002289424127737339
+htru2,random_forest,copula_quantile,class_conditional,target_order,0.1,Synthetic-only,AUROC,0.9624426044203567,0.009306842120807525,50,0.001316186235011118
+htru2,random_forest,copula_quantile,class_conditional,target_order,0.25,Mixed +1x,AUPRC,0.9172909280682259,0.013607486837941338,50,0.0019243892436030022
+htru2,random_forest,copula_quantile,class_conditional,target_order,0.25,Mixed +1x,AUROC,0.9703593198823431,0.006969843674418505,50,0.0009856847451982977
+htru2,random_forest,copula_quantile,class_conditional,target_order,0.25,Mixed +3x,AUPRC,0.9157338111927733,0.013661657907122288,50,0.0019320501896753972
+htru2,random_forest,copula_quantile,class_conditional,target_order,0.25,Mixed +3x,AUROC,0.9696238121854455,0.00704951414744497,50,0.0009969518515457682
+htru2,random_forest,copula_quantile,class_conditional,target_order,0.25,Real-only,AUPRC,0.9190305346615637,0.013397541493738657,50,0.0018946984882901503
+htru2,random_forest,copula_quantile,class_conditional,target_order,0.25,Real-only,AUROC,0.9710002270211575,0.006585792027491353,50,0.0009313716404246874
+htru2,random_forest,copula_quantile,class_conditional,target_order,0.25,Synthetic-only,AUPRC,0.906859778239316,0.015611463440793933,50,0.0022077943326462525
+htru2,random_forest,copula_quantile,class_conditional,target_order,0.25,Synthetic-only,AUROC,0.9661601525743874,0.007945641374611324,50,0.0011236833793728136
+htru2,random_forest,copula_quantile,class_conditional,target_order,0.5,Mixed +1x,AUPRC,0.9210231917158015,0.012489475055781664,50,0.0017662785010806896
+htru2,random_forest,copula_quantile,class_conditional,target_order,0.5,Mixed +1x,AUROC,0.9724446363281959,0.007072225061062858,50,0.0010001636597509983
+htru2,random_forest,copula_quantile,class_conditional,target_order,0.5,Mixed +3x,AUPRC,0.9188100119523632,0.013259729171686638,50,0.001875208882799341
+htru2,random_forest,copula_quantile,class_conditional,target_order,0.5,Mixed +3x,AUROC,0.9717658232506493,0.007371131639250843,50,0.0010424354334265967
+htru2,random_forest,copula_quantile,class_conditional,target_order,0.5,Real-only,AUPRC,0.9229793378922405,0.013128329732433374,50,0.0018566261958913222
+htru2,random_forest,copula_quantile,class_conditional,target_order,0.5,Real-only,AUROC,0.9727742646171752,0.0065704297208985666,50,0.0009291990821914022
+htru2,random_forest,copula_quantile,class_conditional,target_order,0.5,Synthetic-only,AUPRC,0.9091551636761607,0.016178083921880915,50,0.00228792656955341
+htru2,random_forest,copula_quantile,class_conditional,target_order,0.5,Synthetic-only,AUROC,0.967785141476432,0.008121042970051853,50,0.0011484889108862011
+htru2,random_forest,copula_quantile,class_conditional,target_order,1.0,Mixed +1x,AUPRC,0.9248158469658727,0.012794914371812207,50,0.0018094741434019253
+htru2,random_forest,copula_quantile,class_conditional,target_order,1.0,Mixed +1x,AUROC,0.9734935599600683,0.007260842310708574,50,0.0010268381670056467
+htru2,random_forest,copula_quantile,class_conditional,target_order,1.0,Mixed +3x,AUPRC,0.9220678291791029,0.013226727662524945,50,0.0018705417646158163
+htru2,random_forest,copula_quantile,class_conditional,target_order,1.0,Mixed +3x,AUROC,0.9729636053638638,0.0064187351448205315,50,0.0009077462295086027
+htru2,random_forest,copula_quantile,class_conditional,target_order,1.0,Real-only,AUPRC,0.9272972163304511,0.01239956442530519,50,0.0017535632177785553
+htru2,random_forest,copula_quantile,class_conditional,target_order,1.0,Real-only,AUROC,0.97456660863015,0.0066907516153292155,50,0.0009462151676868269
+htru2,random_forest,copula_quantile,class_conditional,target_order,1.0,Synthetic-only,AUPRC,0.9093074285983894,0.015027406805066312,50,0.002125196251102252
+htru2,random_forest,copula_quantile,class_conditional,target_order,1.0,Synthetic-only,AUROC,0.9687113265468714,0.007232573611980093,50,0.001022840369292401
+htru2,random_forest,smote,class_conditional,target_order,0.1,Mixed +1x,AUPRC,0.9109293410832683,0.0152516996794909,50,0.0021569160535977417
+htru2,random_forest,smote,class_conditional,target_order,0.1,Mixed +1x,AUROC,0.9678637205660807,0.007351464250907519,50,0.0010396540446934379
+htru2,random_forest,smote,class_conditional,target_order,0.1,Mixed +3x,AUPRC,0.9103695716633697,0.01556398495033965,50,0.0022010798601341075
+htru2,random_forest,smote,class_conditional,target_order,0.1,Mixed +3x,AUROC,0.9680156972563055,0.007719649375562773,50,0.0010917232843685868
+htru2,random_forest,smote,class_conditional,target_order,0.1,Real-only,AUPRC,0.9117875662474831,0.01475793714354182,50,0.0020870874861046496
+htru2,random_forest,smote,class_conditional,target_order,0.1,Real-only,AUROC,0.9671432672489128,0.007628516289819682,50,0.0010788351197847078
+htru2,random_forest,smote,class_conditional,target_order,0.1,Synthetic-only,AUPRC,0.9058638494597627,0.017570339040772775,50,0.0024848211766954334
+htru2,random_forest,smote,class_conditional,target_order,0.1,Synthetic-only,AUROC,0.9666693756912753,0.0073921719813149775,50,0.0010454109871370035
+htru2,random_forest,smote,class_conditional,target_order,0.25,Mixed +1x,AUPRC,0.9185797896455646,0.013031866356036882,50,0.0018429842143741003
+htru2,random_forest,smote,class_conditional,target_order,0.25,Mixed +1x,AUROC,0.9709848201595541,0.0064789670086413,50,0.0009162643013788368
+htru2,random_forest,smote,class_conditional,target_order,0.25,Mixed +3x,AUPRC,0.9167501694198802,0.013014242002114287,50,0.0018404917543395605
+htru2,random_forest,smote,class_conditional,target_order,0.25,Mixed +3x,AUROC,0.9707298907585876,0.0064891144861828325,50,0.000917699371415148
+htru2,random_forest,smote,class_conditional,target_order,0.25,Real-only,AUPRC,0.9190305346615637,0.013397541493738657,50,0.0018946984882901503
+htru2,random_forest,smote,class_conditional,target_order,0.25,Real-only,AUROC,0.9710002270211575,0.006585792027491353,50,0.0009313716404246874
+htru2,random_forest,smote,class_conditional,target_order,0.25,Synthetic-only,AUPRC,0.9133409576795092,0.014390505039472617,50,0.0020351247396220547
+htru2,random_forest,smote,class_conditional,target_order,0.25,Synthetic-only,AUROC,0.9699497951548957,0.006661910105185544,50,0.0009421363622063769
+htru2,random_forest,smote,class_conditional,target_order,0.5,Mixed +1x,AUPRC,0.9229924400207077,0.01243296197862085,50,0.0017582863450634637
+htru2,random_forest,smote,class_conditional,target_order,0.5,Mixed +1x,AUROC,0.9723015893411504,0.006849318596216929,50,0.000968639925178423
+htru2,random_forest,smote,class_conditional,target_order,0.5,Mixed +3x,AUPRC,0.9212855243015323,0.01296905930062719,50,0.0018341019554167898
+htru2,random_forest,smote,class_conditional,target_order,0.5,Mixed +3x,AUROC,0.9723227942638882,0.006549660802209012,50,0.0009262619135427429
+htru2,random_forest,smote,class_conditional,target_order,0.5,Real-only,AUPRC,0.9229793378922405,0.013128329732433374,50,0.0018566261958913222
+htru2,random_forest,smote,class_conditional,target_order,0.5,Real-only,AUROC,0.9727742646171752,0.0065704297208985666,50,0.0009291990821914022
+htru2,random_forest,smote,class_conditional,target_order,0.5,Synthetic-only,AUPRC,0.9200000532060288,0.01420045627949848,50,0.0020082477862352933
+htru2,random_forest,smote,class_conditional,target_order,0.5,Synthetic-only,AUROC,0.9722461978032837,0.007156159355439765,50,0.0010120337614966022
+htru2,random_forest,smote,class_conditional,target_order,1.0,Mixed +1x,AUPRC,0.9255428525769037,0.012575092801437916,50,0.0017783866787893776
+htru2,random_forest,smote,class_conditional,target_order,1.0,Mixed +1x,AUROC,0.9737318675839401,0.006679086812745194,50,0.0009445655154851542
+htru2,random_forest,smote,class_conditional,target_order,1.0,Mixed +3x,AUPRC,0.9251988237157827,0.011734394996347233,50,0.0016594940550077241
+htru2,random_forest,smote,class_conditional,target_order,1.0,Mixed +3x,AUROC,0.9737864834805987,0.0059008613460181806,50,0.0008345078145222068
+htru2,random_forest,smote,class_conditional,target_order,1.0,Real-only,AUPRC,0.9272972163304511,0.01239956442530519,50,0.0017535632177785553
+htru2,random_forest,smote,class_conditional,target_order,1.0,Real-only,AUROC,0.97456660863015,0.0066907516153292155,50,0.0009462151676868269
+htru2,random_forest,smote,class_conditional,target_order,1.0,Synthetic-only,AUPRC,0.9246110530876152,0.011356417106740447,50,0.0016060399092318164
+htru2,random_forest,smote,class_conditional,target_order,1.0,Synthetic-only,AUROC,0.9730931782838899,0.005570151258620713,50,0.0007877383454410978

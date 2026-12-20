@@ -1,227 +1,76 @@
-# Synthetic Replacement Experiments
+# When Does Synthetic Tabular Data Help Prediction?
 
-This repository evaluates whether simple synthetic tabular data generators can replace or augment real training observations when performance is measured on real unseen data.
+**A Controlled Study of Generator and Classifier Dependence**
 
-The core question is:
+Debra Ritter, Mario Kubek and Kiril Kuzmin
 
-> If a generator is fitted only on a real training fold, can a classifier trained on synthetic or real-plus-synthetic rows match or improve a classifier trained on the corresponding real rows?
+On *Give Me Some Credit*, the same synthetic observations helped one classifier and hurt another. Replacing the full training sample with copula-generated data raised average precision (AP) by 0.0400 for logistic regression and lowered it by 0.0365 for random forests, averaged over 50 splits. The real-only forest still outperformed copula-trained logistic regression.
 
-The package supports four public binary-classification datasets, three generator families, two classifier families, multiple real-data fractions, class-conditional generation, and minority-only sensitivity experiments.
+## Reproduce the six figures
 
-## Current status
+From the repository root, use the saved scores to rebuild the figures without downloading raw data or fitting models.
 
-This is a clean reproducibility baseline. It intentionally does not include the legacy result folders or manuscript tables because the audited implementation required several corrections that can change the numerical findings. Publication results should be regenerated with this version before the paper is revised.
-
-Important safeguards in this version include:
-
-- the development/holdout split is created once per dataset;
-- every validation fold remains real and unseen by preprocessing and generators;
-- training fractions are sampled only from the training side of each cross-validation split;
-- target-order encoding is cross-fitted for outer-training rows;
-- features are standardized inside each outer training fold before distance-based generation;
-- SMOTE-style interpolation uses one scalar interpolation coefficient per synthetic row;
-- minority-only regimes are defined relative to the real minority count, not the total fold size;
-- repeated-cross-validation comparisons use a corrected resampled t-test;
-- Holm adjustment spans the complete searched family within each dataset, model, synthetic mode, and encoding;
-- final holdout comparisons use a matched Real-only model at the same real-data fraction and paired class-stratified bootstrap intervals.
-
-See `docs/FINISHING_PLAN.md` for the recommended sequence of remaining work and `docs/MANUSCRIPT_AUDIT.md` for the manuscript issues that should be addressed after the experiments are rerun.
-
-## Repository structure
-
-```text
-.
-├── README.md
-├── pyproject.toml
-├── requirements.txt
-├── run_experiments.py
-├── data/
-│   └── README.md
-├── docs/
-│   ├── FINISHING_PLAN.md
-│   └── MANUSCRIPT_AUDIT.md
-├── results/
-│   └── README.md
-├── scripts/
-│   ├── evaluate_holdout.py
-│   ├── make_latex_tables.py
-│   └── plot_results.py
-├── src/
-│   └── synthrep/
-│       ├── __init__.py
-│       ├── cli.py
-│       ├── config.py
-│       ├── data.py
-│       ├── experiment.py
-│       ├── generators.py
-│       ├── holdout.py
-│       ├── models.py
-│       ├── plotting.py
-│       ├── preprocessing.py
-│       ├── registry.py
-│       └── stats.py
-└── tests/
+```sh
+python -m pip install numpy pandas scipy matplotlib "seaborn>=0.12"
+python for_paper/scripts/make_paper_figures.py --saved
 ```
 
-## Installation
+Look in `for_paper/figures/` for the PDFs, PNGs, plotted values and validation report. The script also recreates `classifier_comparison.csv` from the fold scores. Add `--comparison-only` to rebuild just the 660 matched pairs and the 24 plotted estimates for Figure 2.
 
-### Using uv
+## Find the results
 
-```bash
-uv venv
-uv sync --extra dev
-```
+| Analysis | Files |
+| --- | --- |
+| Main experiment | [Fold scores](for_paper/scores/main/fold_scores.csv), [means](for_paper/scores/main/summary_scores.csv) and [paired comparisons](for_paper/scores/main/paired_tests_vs_real.csv) |
+| Additional classifier and generator | [XGBoost](for_paper/scores/xgboost/paired_summary.csv) and [TVAE](for_paper/scores/tvae/paired_summary.csv) |
+| Classifier settings and regularization | [Sensitivity analysis](for_paper/scores/sensitivity/paired_summary.csv) and [adjusted C](for_paper/scores/adjusted_c/paired_tests_vs_real.csv) |
+| Preprocessing and dependence | [Paired changes](for_paper/scores/mechanism/paired_effects.csv) |
+| Categorical encoding | [Ordinal](for_paper/data/ordinal_fold_scores.csv) and [one-hot](for_paper/data/onehot_fold_scores.csv) |
+| Internal holdouts | [Aggregate results for all four datasets](for_paper/scores/holdout/) |
 
-Activate the environment if needed:
+In the main results, `AUPRC` means noninterpolated average precision. Each change is relative to the same classifier trained on real data and evaluated on the same real validation fold.
 
-Windows PowerShell:
+The [internal holdout analysis](holdout/README.md) compares real-only training with copula replacement using fixed classifier settings. The original evaluation protocol, implementation, and experiment records are included. To verify the saved results without retraining the models, run `python holdout/verify.py`.
 
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
+## Run the experiments
 
-macOS or Linux:
+The development experiments used Python 3.12.5. Install the package and run the tests from the repository root.
 
-```bash
-source .venv/bin/activate
-```
-
-### Using pip
-
-```bash
-python -m venv .venv
-python -m pip install --upgrade pip
-python -m pip install -e ".[dev]"
-```
-
-The editable install creates the command-line program `synthrep`.
-
-## Prepare the data
-
-Place the four raw CSV files in one local folder:
-
-```text
-data/
-  cs-training.csv
-  UCI_Credit_Card.csv
-  adult.csv
-  HTRU_2.csv
-```
-
-`HTRU_2.csv` should be the original headerless file. Raw data are intentionally excluded from Git. See `data/README.md` for details.
-
-## Run the tests
-
-```bash
+```sh
+python -m pip install -e ".[dev]" numpy==2.2.6 pandas==2.2.2 scipy==1.14.1 scikit-learn==1.5.2
 python -m pytest
 ```
 
-## Run a smoke test
+Place `cs-training.csv`, `UCI_Credit_Card.csv`, `adult.csv` and the headerless `HTRU_2.csv` in `data/`. See the [data guide](data/README%20on%20DATA.md) for the expected columns. Raw datasets are excluded from Git.
 
-```bash
-python run_experiments.py \
-  --data-dir ./data \
-  --out-dir results/smoke \
-  --quick
+### Main comparison
+
+Start with a small test. The second command runs both classifiers on all four datasets.
+
+```sh
+python run_experiments.py --quick --out-dir results/smoke
+python run_experiments.py --models logreg random_forest --out-dir results/revision_main
 ```
 
-The smoke test verifies the complete pipeline but is not suitable for the paper.
+Both classifiers share the synthetic observations generated by bootstrap resampling, within-class interpolation (`smote`) or a Gaussian copula. Each generator uses 10%, 25%, 50% or 100% of the available training fold.
 
-## Main logistic-regression experiment
+Ten repeats of five-fold cross-validation on the 80% development sample produce 38,400 scores and 576 paired comparisons. Add `--resume` to continue an interrupted run with the same settings.
 
-```bash
-python run_experiments.py \
-  --data-dir ./data \
-  --out-dir results/main_logreg \
-  --datasets give_me_credit default_credit adult htru2 \
-  --models logreg \
-  --generators bootstrap smote copula \
-  --training-fractions 0.10 0.25 0.50 1.00 \
-  --mix-amounts 1 3 \
-  --n-splits 5 \
-  --n-repeats 10
+### Additional analyses
+
+```sh
+python run_experiments.py --models logreg --regularization-policy adjusted --out-dir results/revision_adjusted
+python scripts/run_hyperparameter_sensitivity.py --run
+python scripts/run_mechanism.py --run
 ```
 
-## Random-forest robustness experiment
+XGBoost and the tabular variational autoencoder (TVAE) require additional packages.
 
-```bash
-python run_experiments.py \
-  --data-dir ./data \
-  --out-dir results/random_forest \
-  --datasets give_me_credit default_credit adult htru2 \
-  --models random_forest \
-  --generators bootstrap smote copula \
-  --training-fractions 0.10 0.25 0.50 1.00 \
-  --mix-amounts 1 3 \
-  --n-splits 5 \
-  --n-repeats 10
+```sh
+python -m pip install xgboost==2.1.3
+python scripts/run_xgboost.py --run
+python -m pip install torch==2.9.0 ctgan==0.11.1 rdt==1.18.2
+python scripts/run_tvae.py --run
 ```
 
-## Minority-only sensitivity experiment
-
-```bash
-python run_experiments.py \
-  --data-dir ./data \
-  --out-dir results/minority_only \
-  --synthetic-mode minority_only \
-  --datasets give_me_credit default_credit adult htru2 \
-  --models logreg \
-  --generators bootstrap smote copula \
-  --training-fractions 0.10 0.25 0.50 1.00 \
-  --mix-amounts 1 3 \
-  --n-splits 5 \
-  --n-repeats 10
-```
-
-In minority-only mode the regimes are:
-
-- `Real-only`: all real training rows;
-- `Minority-replaced`: real majority rows plus a synthetic minority sample equal in size to the original minority sample;
-- `Minority +1x`: all real rows plus one original-minority-count of synthetic minority rows;
-- `Minority +3x`: all real rows plus three original-minority-counts of synthetic minority rows.
-
-## Ordinal-encoding sensitivity experiment
-
-Only Adult and Default Credit contain categorical processing in the current design:
-
-```bash
-python run_experiments.py \
-  --data-dir ./data \
-  --out-dir results/ordinal_encoding \
-  --categorical-encoding ordinal \
-  --datasets default_credit adult \
-  --models logreg \
-  --generators bootstrap smote copula \
-  --training-fractions 0.10 0.25 0.50 1.00 \
-  --mix-amounts 1 3 \
-  --n-splits 5 \
-  --n-repeats 10
-```
-
-## Output files
-
-Each development run writes:
-
-- `fold_scores.csv`: split-level scores and sample-size metadata;
-- `summary_scores.csv`: descriptive means and standard deviations;
-- `paired_tests_vs_real.csv`: corrected paired differences, confidence intervals, nominal p-values, and Holm-adjusted p-values;
-- `run_manifest.json`: exact configuration, environment versions, dataset metadata, and SHA-256 hashes.
-
-## Final holdout evaluation
-
-Run the holdout script only after the development grid and selection rule are frozen:
-
-```bash
-python scripts/evaluate_holdout.py \
-  --data-dir ./data \
-  --summary results/main_logreg/summary_scores.csv \
-  --manifest results/main_logreg/run_manifest.json \
-  --out-dir results/main_logreg/holdout \
-  --bootstrap-resamples 5000
-```
-
-It writes:
-
-- `selected_development_configs.csv`;
-- `holdout_comparisons.csv` with matched Real-only scores and paired bootstrap intervals;
-- `holdout_predictions.csv.gz` with row-level paired predictions.
+Omit `--run` to preview the four scripts under `scripts/`. To plot completed runs from `results/`, omit `--saved` from the figure command. Figure 5 also uses the saved encoding scores under `for_paper/data/`.

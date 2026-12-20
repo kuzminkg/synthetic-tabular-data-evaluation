@@ -1,0 +1,22 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0",
+  "scipy": "1.17.0",
+  "pandas": "2.2.3",
+  "splits": 5,
+  "models": [
+    "LR",
+    "LR.1",
+    "LR10",
+    "HGB",
+    "RF"
+  ],
+  "sha256": {
+    "give_me_credit": "c8b41762228f4f48603fdb9473b08817973000cdb6dc563d4ca595138d7f0f33",
+    "default_credit": "9e5c04a4331d1e7b7d11b5ce881f550d55c1932292eacfe3734dd4546888ddec",
+    "adult": "262d0be6d233fe15b5d6005733f444a17ae8aff5ceef800920e60f096999c77b",
+    "htru2": "12b5609ae30380d9632b541cf121d24e32f96f53c0ab93e15adcd975e2cf1a11"
+  },
+  "script_sha256": "c28a5390f055b4239e97e1154d704b4d953294d3c1e9860469516759fa7a4f6b"
+}

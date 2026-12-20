@@ -1,0 +1,16 @@
+{
+  "protocol_sha256": "9d8c54fa950bb5c6ba9270f1ae8a9225aa93b0ffa5f71575ff5984056502e5ba",
+  "datasets": [
+    "give_me_credit",
+    "default_credit",
+    "adult",
+    "htru2"
+  ],
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0",
+  "scipy": "1.17.0",
+  "pandas": "2.2.3",
+  "script_sha256": "6569780b907f98dfcd8f6b2aed4afe46fa1f679568a7e5e9c42ce6e0fa6802cd",
+  "compare_sha256": "c28a5390f055b4239e97e1154d704b4d953294d3c1e9860469516759fa7a4f6b"
+}
